@@ -13180,6 +13180,33 @@ function goc2(){ var bayrak=null; try{ bayrak=localStorage.getItem(GOC2); }catch
   metaYaz({t:degisti?Math.max(GOC2_T,((m&&m.t)||0)+1):Math.max(GOC2_T,(m&&m.t)||0),imza:imza(yerel()||yeni)});
   try{ localStorage.setItem(GOC2,'1'); }catch(e){} }
 
+/* ---- 03.12.2026: YENİ PROGRAM (Word: “03.12.2026 ders programı”) — 5 günün tamamı (bir kez; ders adları korunur) ----
+   Değişenler: Pzt 3. ders +5A · Salı 2. ders Ana Sınıfı B (6. dersten) · Salı 6. ders boş · Salı 7. ders 1A (Cuma 8’den) · Salı 8. ders 5A · Cuma 8. ders boş
+   Taşınan dersin adı eski yerinden gelir (5A Pzt 3 ← Salı 7 · 1A Salı 7 ← Cuma 8). */
+var GOC3='dk_prog_goc_20261203', GOC3_T=Date.UTC(2026,11,6,9,0,0);   /* 06.12.2026 12:00 (Türkiye) */
+var YENI3=[
+  ['','4A','5A','6A','2A','2A','1A','1A'],
+  ['','Ana Sınıfı B','5A','2A','3A','','1A','5A'],
+  ['','4A','4A','3A','3A','','7A','7A'],
+  ['','','','','','','6A','6A'],
+  ['','Ana Sınıfı A','8A','8A','','','','']];
+var KAYNAK3={'0,2':[1,6],'1,1':[1,5],'1,6':[4,7]};   /* yeni hücre ← eski [gün,ders] */
+function goc3(){ var bayrak=null; try{ bayrak=localStorage.getItem(GOC3); }catch(e){ return; } if(bayrak) return;
+  try{ if(!localStorage.getItem(GOC2)) localStorage.setItem(GOC2,'1'); }catch(e){}
+  var p=yerel(), periods=(p&&p.periods&&p.periods.length===8)?p.periods:VARS_SAAT, g0=p?kopya(p.grid):[], g=[], degisti=!p;
+  function bul(c,d){ for(var a=0;a<6;a++){ var dd=a===0?d:a-1; if(a>0&&dd===d) continue; var r=g0[dd]||[]; for(var i=0;i<r.length;i++){ var x=r[i]; if(x&&x.c===c) return kopya(x); } } return null; }
+  for(var d=0;d<5;d++){ var r=[], eski=g0[d]||[];
+    for(var i=0;i<periods.length;i++){ var ad=YENI3[d][i]||'', x=eski[i];
+      if(!ad){ r.push(null); continue; }
+      var a=sbAyir(ad), k=KAYNAK3[d+','+i], kx=k?((g0[k[0]]||[])[k[1]]):null, y;
+      if(kx&&kx.c===a.c) y=kopya(kx); else if(x&&x.c===a.c) y=kopya(x); else y=bul(a.c,d)||{c:a.c,s:SUBJ};
+      if(a.sb) y.sb=a.sb; else delete y.sb; r.push(y); }
+    if(kanon(r)!==kanon(g0[d])) degisti=true; g.push(r); }
+  var yeni={grid:g,periods:periods,ov:(p&&p.ov)||{}};
+  var m=metaOku(); if(degisti) uygula(yeni);
+  metaYaz({t:degisti?Math.max(GOC3_T,((m&&m.t)||0)+1):Math.max(GOC3_T,(m&&m.t)||0),imza:imza(yerel()||yeni)});
+  try{ localStorage.setItem(GOC3,'1'); }catch(e){} }
+
 /* ---- bulut ---- */
 async function baglan(){ if(K.fb) return K.fb; var V='https://www.gstatic.com/firebasejs/11.0.1/';
   var A=await import(V+'firebase-app.js'), F=await import(V+'firebase-firestore.js'), Au=await import(V+'firebase-auth.js');
@@ -13227,7 +13254,7 @@ async function dinle(){ if(K.dinliyor) return; try{ var fb=await baglan(); K.din
   }catch(e){ K.dinliyor=false; } }
 async function yokla(){ if(navigator.onLine===false) return; try{ var fb=await baglan(), sn=await fb.F.getDoc(fb.ref); karar(sn.exists()?sn.data():null); }catch(e){} if(!K.dinliyor) dinle(); }
 
-function basla(){ goc(); goc2();
+function basla(){ goc(); goc2(); goc3();
   setInterval(function(){ try{ yerelYakala(); }catch(e){} },2000);
   window.addEventListener('storage',function(e){ if(e.key===KEY) setTimeout(yerelYakala,50); });
   window.addEventListener('online',yokla);
