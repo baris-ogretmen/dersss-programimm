@@ -14240,5 +14240,44 @@ window.HAYAT_KOPRU={"surum":1,"tarih":"2026-12-02","temalar":{"tablet":{"ad":"Ta
   window.HK_UI={surum:1,css:css,band:band,unite:unite,adim:adim,sec:sec,ogrVideo:ogrVideo,veliVideo:veliVideo,veliSatir:veliSatir,veliLinkler:veliLinkler,kutuHTML:kutuHTML,bagla:bagla,tahta:tahta,esc:esc};
 })();
 </script>
+<script id="esnekNotModul">
+/* ===== ℹ️ ESNEK PLAN NOTU — Ders Programım veli ön izlemesinde, "✨ Öğretmen notu" kutusunun altında (Barış, 8 Aralık 2026)
+   Hazır cümleye dokun → nota eklenir · tekrar dokun → çıkar · ✍️ Kendim yazayım → kutuya yazarsın. Ders Saati / Ders Planı ile aynı cümleler. ===== */
+(function(){
+  var CUMLE=[
+    ['🔄 Planlanandan farklı','ℹ️ Ders planlarımız esnek bir yapıda uygulanmaktadır. Bugün öğrencilerimizin ilgi ve ihtiyaçlarını göz önünde bulundurarak planlanan konu yerine yukarıdaki çalışmayı yaptık; planlanan konumuzu bir sonraki dersimizde işleyeceğiz.'],
+    ['🔁 Pekiştirme','ℹ️ Bugün sınıfımızın hazır bulunuşluğuna göre önceki konumuzu pekiştirmeye zaman ayırdık. Yeni konumuza bir sonraki dersimizde geçeceğiz.'],
+    ['⏳ Yarım kaldı','ℹ️ Konumuza bugün başladık; öğrencilerimizin öğrenme hızına göre bir sonraki dersimizde tamamlayacağız.'],
+    ['💡 Merak sorusu','ℹ️ Öğrencilerimizin merak ettiği sorular üzerine dersimizi o yöne genişlettik. Bu esneklik ders planımızın doğal bir parçasıdır; planlanan konumuzu bir sonraki dersimizde işleyeceğiz.'],
+    ['🏫 Okul etkinliği','ℹ️ Bugün okulumuzdaki etkinlik / programdaki değişiklik nedeniyle dersimiz kısa sürdü. Konumuza bir sonraki dersimizde kaldığımız yerden devam edeceğiz.']];
+  var st=document.createElement('style'); st.textContent=
+    '.esn-bar{margin:10px 0 4px;padding:10px 12px;border-radius:14px;background:#fffbeb;border:2px dashed #f59e0b;color:#422006;font-family:inherit}'+
+    '.esn-bar .esn-b{font-weight:900;font-size:14px;margin-bottom:6px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}'+
+    '.esn-bar .esn-b small{font-weight:700;color:#92400e}'+
+    '.esn-bar .esn-l{display:flex;flex-wrap:wrap;gap:6px}'+
+    '.esn-bar button{border:2px solid #f59e0b;background:#fff;color:#78350f;border-radius:999px;padding:7px 12px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;min-height:38px;-webkit-tap-highlight-color:transparent;user-select:none}'+
+    '.esn-bar button:active{transform:scale(.96)}'+
+    '.esn-bar button.on{background:#f59e0b;color:#111}'+
+    '.esn-not{background:#fef9c3;border-radius:8px;padding:2px 6px}';
+  document.head.appendChild(st);
+  function boya(bar,ta){ var v=ta.value||''; bar.querySelectorAll('[data-esn]').forEach(function(b){ var i=+b.dataset.esn; b.classList.toggle('on',i>=0&&v.indexOf(CUMLE[i][1].slice(0,40))>=0); }); }
+  function kaydet(ta){ try{ ta.dispatchEvent(new Event('input',{bubbles:true})); }catch(e){} }
+  function kur(ta){ if(ta.__esn) return; ta.__esn=1; var lab=ta.closest('.dpOnzNot')||ta;
+    var bar=document.createElement('div'); bar.className='esn-bar'; bar.setAttribute('role','group'); bar.setAttribute('aria-label','Esnek plan notu');
+    bar.innerHTML='<div class="esn-b">ℹ️ Bugün işlenen, planlanan ders değil mi? <small>dokun → öğretmen notuna eklenir · tekrar dokun → çıkar</small></div><div class="esn-l">'+
+      CUMLE.map(function(c,i){ return '<button type="button" data-esn="'+i+'" title="'+c[1].replace(/"/g,'&quot;')+'">'+c[0]+'</button>'; }).join('')+
+      '<button type="button" data-esn="-1" title="Öğretmen notuna kendin yaz">✍️ Kendim yazayım</button></div>';
+    lab.parentNode.insertBefore(bar,lab.nextSibling); boya(bar,ta);
+    bar.addEventListener('click',function(e){ var b=e.target.closest('[data-esn]'); if(!b) return; e.preventDefault(); e.stopPropagation(); var i=+b.dataset.esn, v=ta.value||'';
+      if(i<0){ ta.value=(v.trim()?v.replace(/\s+$/,'')+'\n':'')+'ℹ️ '; kaydet(ta); try{ ta.focus(); ta.setSelectionRange(ta.value.length,ta.value.length); }catch(x){} boya(bar,ta); return; }
+      var t=CUMLE[i][1], var0=v.indexOf(t)>=0;
+      CUMLE.forEach(function(c){ v=v.split(c[1]).join(''); }); v=v.replace(/\n{2,}/g,'\n').trim();
+      if(!var0) v=(v?v+'\n':'')+t; ta.value=v; kaydet(ta); boya(bar,ta); });
+    ta.addEventListener('input',function(){ boya(bar,ta); }); }
+  function tara(){ try{ document.querySelectorAll('.dpOnzNot textarea[data-a="not"]').forEach(kur); }catch(e){} }
+  try{ new MutationObserver(function(){ tara(); }).observe(document.body,{childList:true,subtree:true}); }catch(e){ setInterval(tara,1500); }
+  tara();
+})();
+</script>
 </body>
 </html>
