@@ -1,0 +1,2990 @@
+{
+ "aciklama": "Barış Öğretmen 2026–2027 yıllık ders planı. Robotik-Kodlama, Yapay Zekâ, Satranç, Akıl-Zekâ: 12 ünite × 3 hafta = 36 hafta; n = hafta (1–36), unite = floor((n-1)/3)+1, asama = (n-1)%3+1 → 1 Keşfet, 2 Uygula, 3 Üret & Paylaş (anaokulu ve 1–2. sınıfta: Keşfediyoruz, Oynuyoruz, Üretiyoruz). Eğitim Koçluğu: her hafta ayrı konu (n = unite, asama = 1).",
+ "siniflar": {
+  "Ana Sınıfı A": {
+   "seviye": "ana",
+   "dersler": [
+    "robokod",
+    "satranc"
+   ]
+  },
+  "Ana Sınıfı B": {
+   "seviye": "ana",
+   "dersler": [
+    "satranc"
+   ]
+  },
+  "1A": {
+   "seviye": "12",
+   "dersler": [
+    "robokod",
+    "yz",
+    "satranc",
+    "akil"
+   ]
+  },
+  "2A": {
+   "seviye": "12",
+   "dersler": [
+    "robokod",
+    "yz",
+    "satranc",
+    "akil"
+   ]
+  },
+  "3A": {
+   "seviye": "34",
+   "dersler": [
+    "robokod",
+    "yz",
+    "satranc",
+    "akil"
+   ]
+  },
+  "4A": {
+   "seviye": "34",
+   "dersler": [
+    "robokod",
+    "yz",
+    "satranc",
+    "akil"
+   ]
+  },
+  "5A": {
+   "seviye": "56",
+   "dersler": [
+    "robokod",
+    "yz",
+    "satranc",
+    "akil"
+   ]
+  },
+  "6A": {
+   "seviye": "56",
+   "dersler": [
+    "robokod",
+    "yz",
+    "satranc",
+    "akil"
+   ]
+  },
+  "7A": {
+   "seviye": "78",
+   "dersler": [
+    "robokod",
+    "yz",
+    "satranc",
+    "akil"
+   ]
+  },
+  "8A": {
+   "seviye": "78",
+   "dersler": [
+    "kocluk",
+    "robokod"
+   ],
+   "not": "8A Robotik-Kodlama için seviye 78_8, Eğitim Koçluğu için seviye 78 kullanılır"
+  }
+ },
+ "seviyeler": {
+  "ana": "Anaokulu (5–6 yaş)",
+  "12": "1–2. sınıf",
+  "34": "3–4. sınıf",
+  "56": "5–6. sınıf",
+  "78": "7. sınıf (Eğitim Koçluğu: 8. sınıf)",
+  "78_8": "8. sınıf Robotik-Kodlama"
+ },
+ "dersler": {
+  "robokod": "Robotik-Kodlama",
+  "yz": "Yapay Zekâ",
+  "satranc": "Satranç",
+  "akil": "Akıl-Zekâ Oyunları",
+  "kocluk": "Eğitim Koçluğu (8. sınıf, LGS)"
+ },
+ "plan": {
+  "ana": {
+   "robokod": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Robotlar Nerede?",
+     "kazanim": "Çevresindeki makineleri ve robotları fark eder.",
+     "etkinlikler": [
+      "Robot resmi avı",
+      "\"Robot ol\" dans oyunu",
+      "Kutudan robot boyama"
+     ],
+     "deger": "Merak · İletişim"
+    },
+    {
+     "unite": 2,
+     "ad": "Önce–Sonra Sıralama",
+     "kazanim": "Günlük olayları doğru sıraya koyar.",
+     "etkinlikler": [
+      "Diş fırçalama kartları",
+      "Sandviç sıralama oyunu",
+      "Kendi sıra şeridini yap"
+     ],
+     "deger": "Sıralama · Problem çözme"
+    },
+    {
+     "unite": 3,
+     "ad": "Tablet ve Akıllı Tahtayı Doğru Kullanıyorum",
+     "kazanim": "Tableti iki elle tutar, akıllı tahtada dokunma ve sürükleme yapar, işi bitince cihazı kapatır.",
+     "etkinlikler": [
+      "Tableti doğru tutma, açma ve kapatma",
+      "Akıllı tahtada dokun–sürükle oyunu",
+      "“İşim bitince kapatırım” kural kartı"
+     ],
+     "deger": "Sorumluluk · Öz bakım"
+    },
+    {
+     "unite": 4,
+     "ad": "Yönler: İleri–Geri–Sağ–Sol",
+     "kazanim": "Temel yön kavramlarını kullanır.",
+     "etkinlikler": [
+      "Yön şarkısı",
+      "Yere çizili yolda yürüme",
+      "Arkadaşını yönlendir"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 5,
+     "ad": "Oklarla Komut Verelim",
+     "kazanim": "Ok kartlarıyla basit bir yolu tarif eder.",
+     "etkinlikler": [
+      "Ok kartı oyunu",
+      "Halı labirenti",
+      "Hazine avı yolu"
+     ],
+     "deger": "Algoritmik düşünme"
+    },
+    {
+     "unite": 6,
+     "ad": "Renk ve Şekil Örüntüleri",
+     "kazanim": "Basit örüntüyü sürdürür ve oluşturur.",
+     "etkinlikler": [
+      "Boncuk dizme",
+      "Renk treni oyunu",
+      "Kendi örüntünü yap"
+     ],
+     "deger": "Örüntü tanıma"
+    },
+    {
+     "unite": 7,
+     "ad": "Tekrar Eden Hareketler",
+     "kazanim": "Tekrar eden hareketleri fark eder.",
+     "etkinlikler": [
+      "Alkış–zıpla dansı",
+      "Şarkıdaki tekrarlar",
+      "Tekrar kolyesi"
+     ],
+     "deger": "Döngü sezgisi"
+    },
+    {
+     "unite": 8,
+     "ad": "Eğer… O Zaman",
+     "kazanim": "Basit neden-sonuç kurallarını uygular.",
+     "etkinlikler": [
+      "Kırmızı ışıkta dur oyunu",
+      "Havaya göre kıyafet",
+      "Kural kartları"
+     ],
+     "deger": "Neden-sonuç"
+    },
+    {
+     "unite": 9,
+     "ad": "Hata Bul, Düzelt!",
+     "kazanim": "Yanlış adımı bulup düzeltir.",
+     "etkinlikler": [
+      "Karışık yol kartları",
+      "Robot şaşırdı oyunu",
+      "Düzelt ve dene"
+     ],
+     "deger": "Deneme-yanılma"
+    },
+    {
+     "unite": 10,
+     "ad": "Sanal Robotla Tanışma",
+     "kazanim": "Tahtadaki sanal robota yön komutu verir.",
+     "etkinlikler": [
+      "Robot Lab: Hedefe Git",
+      "Sırayla komut ver",
+      "Takım görevi"
+     ],
+     "deger": "Dijital okuryazarlık"
+    },
+    {
+     "unite": 11,
+     "ad": "Robotumu Tasarlıyorum",
+     "kazanim": "Hayalindeki robotu tasarlayıp anlatır.",
+     "etkinlikler": [
+      "Atık malzemeden robot",
+      "Robotuna isim ver",
+      "Robotunu tanıt"
+     ],
+     "deger": "Yaratıcılık"
+    },
+    {
+     "unite": 12,
+     "ad": "Birlikte Kodlayalım: Küçük Mucitler Sergisi",
+     "kazanim": "Arkadaşlarıyla bir görevi birlikte tamamlar, yaptıklarını paylaşır.",
+     "etkinlikler": [
+      "Takım labirenti",
+      "Sergi hazırlığı",
+      "Aile ile paylaşım"
+     ],
+     "deger": "İş birliği · Paylaşım"
+    }
+   ],
+   "satranc": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Satranç Masalı",
+     "kazanim": "Satranç tahtası ve taşlarla tanışır.",
+     "etkinlikler": [
+      "Satranç masalı",
+      "Taşlara dokun–tanı",
+      "Siyah-beyaz kareler"
+     ],
+     "deger": "Merak"
+    },
+    {
+     "unite": 2,
+     "ad": "Tahta: Açık ve Koyu Kareler",
+     "kazanim": "Tahtadaki renk düzenini fark eder.",
+     "etkinlikler": [
+      "Dama boyama",
+      "Kare atlama oyunu",
+      "Renk bulmacası"
+     ],
+     "deger": "Görsel algı"
+    },
+    {
+     "unite": 3,
+     "ad": "Piyon Asker",
+     "kazanim": "Piyonun ileri gidişini canlandırır.",
+     "etkinlikler": [
+      "Piyon yürüyüşü",
+      "Piyon yarışı",
+      "Piyon şarkısı"
+     ],
+     "deger": "Kural takibi"
+    },
+    {
+     "unite": 4,
+     "ad": "Kale Kule",
+     "kazanim": "Kalenin düz gidişini gösterir.",
+     "etkinlikler": [
+      "Düz yol oyunu",
+      "Kale ile hedefe git",
+      "Kule yapımı"
+     ],
+     "deger": "Yön kavramı"
+    },
+    {
+     "unite": 5,
+     "ad": "Fil Çapraz Gider",
+     "kazanim": "Filin çapraz gidişini gösterir.",
+     "etkinlikler": [
+      "Çapraz yürüyüş",
+      "Aynı renk kuralı",
+      "Fil avı"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 6,
+     "ad": "At Zıplar",
+     "kazanim": "Atın L hareketini oyunla dener.",
+     "etkinlikler": [
+      "L yürüyüşü",
+      "Atlı zıplama",
+      "At ile hazine"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 7,
+     "ad": "Vezir ve Şah",
+     "kazanim": "Vezir ve şahın özelliklerini söyler.",
+     "etkinlikler": [
+      "Saray masalı",
+      "Şahı koru oyunu",
+      "Vezirin gücü"
+     ],
+     "deger": "Koruma · Sorumluluk"
+    },
+    {
+     "unite": 8,
+     "ad": "Taş Yeme Oyunları",
+     "kazanim": "Taşların yeme kuralını uygular.",
+     "etkinlikler": [
+      "Mini oyunlar",
+      "Piyon savaşı",
+      "Yem avı"
+     ],
+     "deger": "Strateji"
+    },
+    {
+     "unite": 9,
+     "ad": "Şahı Koru",
+     "kazanim": "Şahın tehlikede olduğunu fark eder.",
+     "etkinlikler": [
+      "Şah çekme oyunu",
+      "Kaç–Koru",
+      "Tehlike avı"
+     ],
+     "deger": "Dikkat"
+    },
+    {
+     "unite": 10,
+     "ad": "Mini Satranç Oyunları",
+     "kazanim": "Az taşla oyunlar oynar.",
+     "etkinlikler": [
+      "Piyon oyunu",
+      "Kale–piyon oyunu",
+      "Takım oyunu"
+     ],
+     "deger": "Sabır"
+    },
+    {
+     "unite": 11,
+     "ad": "Kazanmak ve Kaybetmek",
+     "kazanim": "Oyun sonunda duygularını yönetir.",
+     "etkinlikler": [
+      "Tokalaşma",
+      "Tebrik etme",
+      "Duygu kartları"
+     ],
+     "deger": "Sporcu ahlakı"
+    },
+    {
+     "unite": 12,
+     "ad": "Minik Satranç Şenliği",
+     "kazanim": "Öğrendiklerini şenlikte gösterir.",
+     "etkinlikler": [
+      "Taş geçidi",
+      "Mini turnuva",
+      "Madalya töreni"
+     ],
+     "deger": "Özgüven"
+    }
+   ]
+  },
+  "12": {
+   "robokod": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Kodlama Nedir?",
+     "kazanim": "Kodlamanın günlük hayattaki yerini fark eder.",
+     "etkinlikler": [
+      "Evdeki makineler sohbeti",
+      "Robot öğretmen oyunu",
+      "Atölye kural panosu"
+     ],
+     "deger": "Merak"
+    },
+    {
+     "unite": 2,
+     "ad": "Algoritma: Adım Adım",
+     "kazanim": "Bir işi adımlara böler.",
+     "etkinlikler": [
+      "Sandviç algoritması",
+      "Adım kartları",
+      "Kendi algoritmanı çiz"
+     ],
+     "deger": "Algoritmik düşünme"
+    },
+    {
+     "unite": 3,
+     "ad": "Yön ve Konum",
+     "kazanim": "Izgarada yön ve konum belirtir.",
+     "etkinlikler": [
+      "Kareli kâğıt yolları",
+      "Satır–sütun oyunu",
+      "Hazine haritası"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 4,
+     "ad": "Ekransız Kodlama Kartları",
+     "kazanim": "Ok komutlarıyla bir yolu programlar.",
+     "etkinlikler": [
+      "Kart dizisi",
+      "Arkadaşını kodla",
+      "Labirent görevleri"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 5,
+     "ad": "Tablet, Bilgisayar ve Akıllı Tahta",
+     "kazanim": "Tablet, bilgisayar ve akıllı tahtayı açıp kapatır ve fare, klavye ile dokunmatik ekranı amacına uygun kullanır.",
+     "etkinlikler": [
+      "Cihazlarımızı tanıyoruz: aç, kapat, şarj et",
+      "Fare ve dokunmatik ekranla oyun",
+      "Akıllı tahtada çiz, kaydet, sil"
+     ],
+     "deger": "Sorumluluk · Dijital okuryazarlık"
+    },
+    {
+     "unite": 6,
+     "ad": "Döngülerle Kısaltma",
+     "kazanim": "Tekrar eden komutları döngüyle yazar.",
+     "etkinlikler": [
+      "Dans döngüsü",
+      "Kare çizme",
+      "Robot Lab: Kare Çiz"
+     ],
+     "deger": "Döngü"
+    },
+    {
+     "unite": 7,
+     "ad": "Hata Ayıklama",
+     "kazanim": "Programdaki hatayı bulup düzeltir.",
+     "etkinlikler": [
+      "Bozuk yol kartları",
+      "Böcek avı",
+      "Düzelt–dene"
+     ],
+     "deger": "Deneme-yanılma"
+    },
+    {
+     "unite": 8,
+     "ad": "ScratchJr ile Tanışma",
+     "kazanim": "Bloklarla karakteri hareket ettirir.",
+     "etkinlikler": [
+      "ScratchJr turu",
+      "Karakteri yürüt",
+      "Ses ekle"
+     ],
+     "deger": "Dijital okuryazarlık"
+    },
+    {
+     "unite": 9,
+     "ad": "Olaylar: Dokun ve Başla",
+     "kazanim": "Bir olayla komut başlatır.",
+     "etkinlikler": [
+      "Dokununca konuşan karakter",
+      "Başla bayrağı",
+      "Mini sahne"
+     ],
+     "deger": "Neden-sonuç"
+    },
+    {
+     "unite": 10,
+     "ad": "Hikâye Kodlayalım",
+     "kazanim": "Kısa bir hikâyeyi bloklarla canlandırır.",
+     "etkinlikler": [
+      "Hikâye kurgula",
+      "Sahne ve karakter",
+      "Canlandır"
+     ],
+     "deger": "Yaratıcılık"
+    },
+    {
+     "unite": 11,
+     "ad": "Sanal Robot Görevleri",
+     "kazanim": "Hedefe ulaşan komut dizisi kurar.",
+     "etkinlikler": [
+      "Robot Lab görevleri",
+      "Engel aş",
+      "Takım yarışı"
+     ],
+     "deger": "İş birliği"
+    },
+    {
+     "unite": 12,
+     "ad": "Mini Proje ve Sergi",
+     "kazanim": "Ürününü tanıtır, arkadaşına geri bildirim verir.",
+     "etkinlikler": [
+      "Proje seçimi",
+      "Yapım",
+      "Sergi"
+     ],
+     "deger": "Özgüven"
+    }
+   ],
+   "satranc": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Satranç Tahtası",
+     "kazanim": "Tahtayı doğru kurar, kareleri tanır.",
+     "etkinlikler": [
+      "Tahta kurma",
+      "Satır–sütun",
+      "Kare bulma"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 2,
+     "ad": "Piyon",
+     "kazanim": "Piyon hareketini ve yemesini uygular.",
+     "etkinlikler": [
+      "Piyon yarışı",
+      "Çapraz yeme",
+      "Piyon savaşı"
+     ],
+     "deger": "Kural takibi"
+    },
+    {
+     "unite": 3,
+     "ad": "Kale ve Fil",
+     "kazanim": "Kale ve filin hareketlerini uygular.",
+     "etkinlikler": [
+      "Kale labirenti",
+      "Fil yolu",
+      "Taş avı"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 4,
+     "ad": "At",
+     "kazanim": "Atın L hareketini uygular.",
+     "etkinlikler": [
+      "At turu",
+      "Hedef kare",
+      "At bulmacası"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 5,
+     "ad": "Vezir ve Şah",
+     "kazanim": "Vezir ve şah hareketlerini uygular.",
+     "etkinlikler": [
+      "Vezir avı",
+      "Şah yürüyüşü",
+      "Mini oyun"
+     ],
+     "deger": "Kural takibi"
+    },
+    {
+     "unite": 6,
+     "ad": "Taşların Değeri",
+     "kazanim": "Taşların puan değerlerini karşılaştırır.",
+     "etkinlikler": [
+      "Değer kartları",
+      "Takas oyunu",
+      "Puan hesabı"
+     ],
+     "deger": "Matematiksel düşünme"
+    },
+    {
+     "unite": 7,
+     "ad": "Şah Çekme ve Kurtulma",
+     "kazanim": "Şah çekmeyi ve kurtulma yollarını bilir.",
+     "etkinlikler": [
+      "Kaç–Kapat–Ye",
+      "Bulmacalar",
+      "Eşli oyun"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 8,
+     "ad": "Mat Nedir?",
+     "kazanim": "Basit mat durumlarını tanır.",
+     "etkinlikler": [
+      "Mat mı değil mi?",
+      "Tek hamlede mat",
+      "Bulmaca"
+     ],
+     "deger": "Analitik düşünme"
+    },
+    {
+     "unite": 9,
+     "ad": "Rok ve Terfi",
+     "kazanim": "Özel kuralları uygular.",
+     "etkinlikler": [
+      "Rok uygulaması",
+      "Piyon terfisi",
+      "Mini oyun"
+     ],
+     "deger": "Kural takibi"
+    },
+    {
+     "unite": 10,
+     "ad": "Pat ve Beraberlik",
+     "kazanim": "Pat durumunu ayırt eder.",
+     "etkinlikler": [
+      "Pat bulmacası",
+      "Sayma oyunu",
+      "Sohbet"
+     ],
+     "deger": "Eleştirel düşünme"
+    },
+    {
+     "unite": 11,
+     "ad": "Tam Oyun",
+     "kazanim": "Kurallara uyarak tam oyun oynar.",
+     "etkinlikler": [
+      "Tam oyun",
+      "Kare adları",
+      "Tokalaşma"
+     ],
+     "deger": "Sporcu ahlakı"
+    },
+    {
+     "unite": 12,
+     "ad": "Sınıf Turnuvası",
+     "kazanim": "Turnuvada kurallara uyar, sonucu kabullenir.",
+     "etkinlikler": [
+      "Turnuva",
+      "Madalya",
+      "Değerlendirme"
+     ],
+     "deger": "Özgüven"
+    }
+   ],
+   "yz": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Yapay Zekâ Nedir?",
+     "kazanim": "Yapay zekâyı basitçe tanımlar.",
+     "etkinlikler": [
+      "Bu YZ mi? oyunu",
+      "Örnek avı",
+      "Sohbet"
+     ],
+     "deger": "Merak"
+    },
+    {
+     "unite": 2,
+     "ad": "Günlük Hayatta YZ",
+     "kazanim": "Çevresindeki YZ örneklerini bulur.",
+     "etkinlikler": [
+      "Evde ve okulda YZ",
+      "Resimli liste",
+      "Paylaşım"
+     ],
+     "deger": "Farkındalık"
+    },
+    {
+     "unite": 3,
+     "ad": "Veri Nedir?",
+     "kazanim": "Veriyi toplar ve gruplar.",
+     "etkinlikler": [
+      "Sınıf anketi",
+      "Resimli grafik",
+      "Yorumlama"
+     ],
+     "deger": "Veri okuryazarlığı"
+    },
+    {
+     "unite": 4,
+     "ad": "Örüntü Bulma",
+     "kazanim": "Verideki örüntüyü fark eder.",
+     "etkinlikler": [
+      "Şekil örüntüleri",
+      "Tahmin",
+      "Oyun"
+     ],
+     "deger": "Örüntü tanıma"
+    },
+    {
+     "unite": 5,
+     "ad": "Sınıflama",
+     "kazanim": "Nesneleri etiketleyip sınıflar.",
+     "etkinlikler": [
+      "Etiketleme oyunu",
+      "Sepet ayırma",
+      "Kontrol et"
+     ],
+     "deger": "Sınıflama"
+    },
+    {
+     "unite": 6,
+     "ad": "Sohbet Eden Yapay Zekâ",
+     "kazanim": "Yapay zekâ asistanının sorulara cevap verdiğini ve yalnız öğretmeni ya da ailesiyle birlikte kullanılacağını söyler.",
+     "etkinlikler": [
+      "Öğretmen tahtada soruyor, cevabı tahmin ediyoruz",
+      "Net soru–belirsiz soru oyunu",
+      "“Büyüğümle kullanırım” kural kartı"
+     ],
+     "deger": "Sorumluluk"
+    },
+    {
+     "unite": 7,
+     "ad": "Teachable Machine ile Tanışma",
+     "kazanim": "Öğretmen eşliğinde resimle basit model eğitir.",
+     "etkinlikler": [
+      "Model eğit",
+      "Test et",
+      "Sohbet"
+     ],
+     "deger": "Dijital okuryazarlık"
+    },
+    {
+     "unite": 8,
+     "ad": "Çizimi Tanıyan Makine",
+     "kazanim": "Quick Draw ile tahmini gözlemler.",
+     "etkinlikler": [
+      "Quick Draw",
+      "AutoDraw",
+      "Karşılaştır"
+     ],
+     "deger": "Deneme"
+    },
+    {
+     "unite": 9,
+     "ad": "Derslerimde Yapay Zekâ",
+     "kazanim": "Öğretmeni eşliğinde ders konusuyla ilgili yapay zekâya soru sorar, cevabı kitapla karşılaştırır.",
+     "etkinlikler": [
+      "Hayat Bilgisi sorumuzu tahtada soruyoruz",
+      "Matematik hikâyesini birlikte çözüyoruz",
+      "Cevabı kitapla karşılaştırıyoruz"
+     ],
+     "deger": "Merak · Doğruluk"
+    },
+    {
+     "unite": 10,
+     "ad": "YZ Yanılabilir: Güvenli Kullanım",
+     "kazanim": "Yapay zekânın yanılabileceğini açıklar, özel bilgisini paylaşmaz.",
+     "etkinlikler": [
+      "Doğru mu yanlış mı oyunu",
+      "Söylerim–söylemem kartları",
+      "Sınıf sözümüz"
+     ],
+     "deger": "Eleştirel düşünme · Güvenlik"
+    },
+    {
+     "unite": 11,
+     "ad": "YZ ile Yaratıcılık",
+     "kazanim": "YZ destekli çizim ve hikâye dener.",
+     "etkinlikler": [
+      "Hikâye tamamla",
+      "Resim fikri",
+      "Paylaş"
+     ],
+     "deger": "Yaratıcılık"
+    },
+    {
+     "unite": 12,
+     "ad": "Proje ve Sergi",
+     "kazanim": "Basit bir YZ fikrini sunar.",
+     "etkinlikler": [
+      "Fikir",
+      "Poster",
+      "Sergi"
+     ],
+     "deger": "Sunum"
+    }
+   ],
+   "akil": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Akıl Oyunları",
+     "kazanim": "Oyun kurallarını anlar ve uygular.",
+     "etkinlikler": [
+      "Tanışma oyunu",
+      "Kural kartları",
+      "Isınma"
+     ],
+     "deger": "Kural takibi"
+    },
+    {
+     "unite": 2,
+     "ad": "Görsel Dikkat",
+     "kazanim": "Dikkatini sürdürerek ayrıntıyı fark eder.",
+     "etkinlikler": [
+      "Farkı bul",
+      "Gizli nesne",
+      "Süreli oyun"
+     ],
+     "deger": "Dikkat"
+    },
+    {
+     "unite": 3,
+     "ad": "Hafıza Oyunları",
+     "kazanim": "Görsel ve işitsel hafızasını kullanır.",
+     "etkinlikler": [
+      "Kart hafıza",
+      "Sıra hatırla",
+      "Hafıza zinciri"
+     ],
+     "deger": "Hafıza"
+    },
+    {
+     "unite": 4,
+     "ad": "Örüntü ve Sıralama",
+     "kazanim": "Şekil ve sayı örüntülerini tamamlar.",
+     "etkinlikler": [
+      "Örüntü kartı",
+      "Eksik şekil",
+      "Kendi örüntün"
+     ],
+     "deger": "Örüntü tanıma"
+    },
+    {
+     "unite": 5,
+     "ad": "Tangram",
+     "kazanim": "Parçalarla şekil oluşturur.",
+     "etkinlikler": [
+      "Hayvan şekilleri",
+      "Serbest tasarım",
+      "Eşli yarış"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 6,
+     "ad": "Labirent ve Yol",
+     "kazanim": "Planlayarak labirent çözer.",
+     "etkinlikler": [
+      "Kâğıt labirent",
+      "Zaman yarışı",
+      "Kendi labirentin"
+     ],
+     "deger": "Planlama"
+    },
+    {
+     "unite": 7,
+     "ad": "Sayı Bulmacaları",
+     "kazanim": "Basit sayı bulmacaları çözer.",
+     "etkinlikler": [
+      "Sayı zinciri",
+      "4x4 mini sudoku",
+      "Toplam bulmacası"
+     ],
+     "deger": "Matematiksel düşünme"
+    },
+    {
+     "unite": 8,
+     "ad": "Mantık Soruları",
+     "kazanim": "Basit mantık sorularını çözüp açıklar.",
+     "etkinlikler": [
+      "Kim nerede?",
+      "Doğru–yanlış",
+      "Sohbet"
+     ],
+     "deger": "Mantıksal düşünme"
+    },
+    {
+     "unite": 9,
+     "ad": "Üç Taş ve Nim",
+     "kazanim": "Kazanma stratejisi arar.",
+     "etkinlikler": [
+      "Üç taş",
+      "Nim",
+      "Eşli turnuva"
+     ],
+     "deger": "Strateji"
+    },
+    {
+     "unite": 10,
+     "ad": "Simetri ve Ayna",
+     "kazanim": "Simetriyi tamamlar.",
+     "etkinlikler": [
+      "Ayna çizimi",
+      "Simetri tamamla",
+      "Kelebek"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 11,
+     "ad": "Takım Bulmaca Yarışı",
+     "kazanim": "İş birliğiyle bulmaca çözer.",
+     "etkinlikler": [
+      "İstasyonlar",
+      "Takım puanı",
+      "Ödül"
+     ],
+     "deger": "İş birliği"
+    },
+    {
+     "unite": 12,
+     "ad": "Akıl Oyunları Turnuvası",
+     "kazanim": "Öğrendiği oyunlarda yarışır.",
+     "etkinlikler": [
+      "Turnuva",
+      "Final",
+      "Madalya"
+     ],
+     "deger": "Sporcu ahlakı"
+    }
+   ]
+  },
+  "34": {
+   "robokod": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Bilgisayarla Düşünme",
+     "kazanim": "Problem çözme adımlarını açıklar.",
+     "etkinlikler": [
+      "Günlük problemi parçala",
+      "Algoritma kartları",
+      "Atölye kuralları"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 2,
+     "ad": "Algoritma ve Akış Şeması",
+     "kazanim": "Basit akış şeması çizer.",
+     "etkinlikler": [
+      "Sabah rutini şeması",
+      "Başla–Bitir sembolleri",
+      "Eşli şema"
+     ],
+     "deger": "Algoritmik düşünme"
+    },
+    {
+     "unite": 3,
+     "ad": "Scratch'e Giriş",
+     "kazanim": "Scratch arayüzünü tanır, kukla hareket ettirir.",
+     "etkinlikler": [
+      "Arayüz turu",
+      "Kuklayı yürüt",
+      "Dekor değiştir"
+     ],
+     "deger": "Dijital okuryazarlık"
+    },
+    {
+     "unite": 4,
+     "ad": "Olaylar ve Sıralı Komutlar",
+     "kazanim": "Olay bloklarıyla sahne kurar.",
+     "etkinlikler": [
+      "Tıkla–konuş",
+      "Tuşla hareket",
+      "Diyalog sahnesi"
+     ],
+     "deger": "Neden-sonuç"
+    },
+    {
+     "unite": 5,
+     "ad": "Bilgisayar, Tablet ve Akıllı Tahta Kullanımı",
+     "kazanim": "Dosya oluşturup adlandırır ve kaydeder, klavye kısayollarını ve akıllı tahta araçlarını amacına uygun kullanır.",
+     "etkinlikler": [
+      "Dosya ve klasör: kaydet, bul, aç",
+      "Klavye ve kısayollar: kopyala–yapıştır",
+      "Akıllı tahtada sunum ve çizim araçları"
+     ],
+     "deger": "Dijital okuryazarlık · Düzen"
+    },
+    {
+     "unite": 6,
+     "ad": "Döngüler",
+     "kazanim": "Tekrarı döngü bloklarıyla kurar.",
+     "etkinlikler": [
+      "Çokgen çizimi",
+      "Sürekli hareket",
+      "Animasyon"
+     ],
+     "deger": "Döngü"
+    },
+    {
+     "unite": 7,
+     "ad": "Koşullar: Eğer–İse",
+     "kazanim": "Koşula göre karar veren program yazar.",
+     "etkinlikler": [
+      "Kenara değince dön",
+      "Renge dokununca",
+      "Mini labirent"
+     ],
+     "deger": "Karar verme"
+    },
+    {
+     "unite": 8,
+     "ad": "Değişkenler ve Puan",
+     "kazanim": "Değişkenle skor tutar.",
+     "etkinlikler": [
+      "Skor değişkeni",
+      "Toplama oyunu",
+      "Süre sayacı"
+     ],
+     "deger": "Veri kavramı"
+    },
+    {
+     "unite": 9,
+     "ad": "Oyun Tasarımı ve Hata Ayıklama",
+     "kazanim": "Basit bir oyunu planlayıp kodlar, hataları sistemli biçimde bulup düzeltir.",
+     "etkinlikler": [
+      "Oyun fikri ve plan",
+      "Kodlama ve eşli test",
+      "Hata listesi ve düzeltme"
+     ],
+     "deger": "Tasarım · Eleştirel düşünme"
+    },
+    {
+     "unite": 10,
+     "ad": "Robotik: Sensör–Motor–Kontrol",
+     "kazanim": "Robotun temel parçalarını açıklar.",
+     "etkinlikler": [
+      "Robot ol oyunu",
+      "Girdi–çıktı kartları",
+      "Sanal robot"
+     ],
+     "deger": "Sistem düşüncesi"
+    },
+    {
+     "unite": 11,
+     "ad": "Sanal Robot Görevleri",
+     "kazanim": "Döngü ve koşullu robot görevleri çözer.",
+     "etkinlikler": [
+      "Robot Lab: Engelleri Aş",
+      "Zikzak Yol",
+      "Takım görevi"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 12,
+     "ad": "Yıl Sonu Proje Sergisi",
+     "kazanim": "Projesini sunar, gelişimini değerlendirir.",
+     "etkinlikler": [
+      "Proje planı",
+      "Yapım",
+      "Sergi ve sertifika"
+     ],
+     "deger": "Özgüven · Sunum"
+    }
+   ],
+   "satranc": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Satrancın Tarihi",
+     "kazanim": "Satrancın tarihini ve kurallarını hatırlar.",
+     "etkinlikler": [
+      "Tarih hikâyesi",
+      "Tahta kurma",
+      "Kural tekrarı"
+     ],
+     "deger": "Kültürel bilgi"
+    },
+    {
+     "unite": 2,
+     "ad": "Notasyon",
+     "kazanim": "Hamleleri notasyonla yazar ve okur.",
+     "etkinlikler": [
+      "Kare adları",
+      "Hamle yazma",
+      "Oyun kaydı"
+     ],
+     "deger": "Okuryazarlık"
+    },
+    {
+     "unite": 3,
+     "ad": "Taş Değerleri ve Takas",
+     "kazanim": "Doğru takas kararı verir.",
+     "etkinlikler": [
+      "Takas bulmacası",
+      "Puan hesabı",
+      "Oyun"
+     ],
+     "deger": "Karar verme"
+    },
+    {
+     "unite": 4,
+     "ad": "Mat Kalıpları I",
+     "kazanim": "Vezir ve kale ile mat kurar.",
+     "etkinlikler": [
+      "Merdiven matı",
+      "Bulmaca",
+      "Eşli çalışma"
+     ],
+     "deger": "Analitik düşünme"
+    },
+    {
+     "unite": 5,
+     "ad": "Mat Kalıpları II",
+     "kazanim": "Şah ve vezir ile mat eder.",
+     "etkinlikler": [
+      "Teknik çalışma",
+      "Süreli deneme",
+      "Yarış"
+     ],
+     "deger": "Planlama"
+    },
+    {
+     "unite": 6,
+     "ad": "Açılış İlkeleri",
+     "kazanim": "Merkez ve gelişim ilkesini uygular.",
+     "etkinlikler": [
+      "İyi–kötü açılış",
+      "Çoban matını önleme",
+      "Oyun"
+     ],
+     "deger": "Stratejik düşünme"
+    },
+    {
+     "unite": 7,
+     "ad": "Taktik: Çatal",
+     "kazanim": "Çatal desenini bulur.",
+     "etkinlikler": [
+      "Çatal bulmacaları",
+      "At çatalı",
+      "Oyun"
+     ],
+     "deger": "Örüntü tanıma"
+    },
+    {
+     "unite": 8,
+     "ad": "Taktik: Şiş ve Bağlama",
+     "kazanim": "Şiş ve bağlamayı kullanır.",
+     "etkinlikler": [
+      "Bulmaca istasyonu",
+      "Eşli çözüm",
+      "Oyun"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 9,
+     "ad": "Savunma",
+     "kazanim": "Tehdidi fark edip savunur.",
+     "etkinlikler": [
+      "Tehdit avı",
+      "Savunma bulmacası",
+      "Oyun"
+     ],
+     "deger": "Dikkat"
+    },
+    {
+     "unite": 10,
+     "ad": "Oyun Sonu Temelleri",
+     "kazanim": "Temel piyon oyun sonlarını bilir.",
+     "etkinlikler": [
+      "Kare kuralı",
+      "Geçer piyon",
+      "Uygulama"
+     ],
+     "deger": "Planlama"
+    },
+    {
+     "unite": 11,
+     "ad": "Kendi Oyununu Analiz Et",
+     "kazanim": "Hatalarından öğrenir.",
+     "etkinlikler": [
+      "Oyun kaydı",
+      "Hata defteri",
+      "Eşli analiz"
+     ],
+     "deger": "Öz değerlendirme"
+    },
+    {
+     "unite": 12,
+     "ad": "Sınıf Ligi ve Final",
+     "kazanim": "Turnuvada stratejik oynar.",
+     "etkinlikler": [
+      "Lig maçları",
+      "Final",
+      "Ödül"
+     ],
+     "deger": "Sporcu ahlakı"
+    }
+   ],
+   "yz": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Yapay Zekâ Nedir?",
+     "kazanim": "YZ'yi tanımlar, insan zekâsıyla karşılaştırır.",
+     "etkinlikler": [
+      "Bu YZ mi?",
+      "Karşılaştırma",
+      "Tartışma"
+     ],
+     "deger": "Eleştirel düşünme"
+    },
+    {
+     "unite": 2,
+     "ad": "Veri Toplama ve Grafik",
+     "kazanim": "Veri toplayıp grafikle gösterir.",
+     "etkinlikler": [
+      "Sınıf anketi",
+      "Sütun grafiği",
+      "Yorum"
+     ],
+     "deger": "Veri okuryazarlığı"
+    },
+    {
+     "unite": 3,
+     "ad": "Örüntü ve Tahmin",
+     "kazanim": "Veriden tahmin yapar.",
+     "etkinlikler": [
+      "Hava durumu tahmini",
+      "Örüntü kartları",
+      "Tartışma"
+     ],
+     "deger": "Analitik düşünme"
+    },
+    {
+     "unite": 4,
+     "ad": "Sınıflandırma ve Etiket",
+     "kazanim": "Etiketli veriyle sınıflama yapar.",
+     "etkinlikler": [
+      "Etiketleme",
+      "Karar ağacı",
+      "Oyun"
+     ],
+     "deger": "Sınıflama"
+    },
+    {
+     "unite": 5,
+     "ad": "Görüntü Tanıma Modeli",
+     "kazanim": "Teachable Machine ile görüntü modeli eğitir.",
+     "etkinlikler": [
+      "Veri topla",
+      "Eğit",
+      "Test et"
+     ],
+     "deger": "Model kavramı"
+    },
+    {
+     "unite": 6,
+     "ad": "Ses Tanıma Modeli",
+     "kazanim": "Ses modeli eğitip test eder.",
+     "etkinlikler": [
+      "Ses örnekleri",
+      "Eğit",
+      "Komutla kontrol"
+     ],
+     "deger": "Deneme"
+    },
+    {
+     "unite": 7,
+     "ad": "Makine Öğrenmesi ve Scratch",
+     "kazanim": "Modeli bir oyuna bağlar (ML4Kids).",
+     "etkinlikler": [
+      "Proje seçimi",
+      "Model",
+      "Oyun"
+     ],
+     "deger": "Algoritmik düşünme"
+    },
+    {
+     "unite": 8,
+     "ad": "Yapay Zekâ Asistanları: ChatGPT ve Gemini",
+     "kazanim": "Yapay zekâ asistanının arama motorundan farkını ve yaş kurallarını açıklar.",
+     "etkinlikler": [
+      "Öğretmen aynı soruyu iki asistana soruyor",
+      "Asistan mı arama motoru mu?",
+      "Yaş kuralı ve aile izni"
+     ],
+     "deger": "Dijital vatandaşlık"
+    },
+    {
+     "unite": 9,
+     "ad": "Yapay Zekâya İyi Soru Sormak",
+     "kazanim": "Kim için, ne ve nasıl sorularıyla net bir istem yazar.",
+     "etkinlikler": [
+      "Belirsiz–net soru karşılaştırması",
+      "Soru kartımı yazıyorum",
+      "En iyi soruyu tahtada deniyoruz"
+     ],
+     "deger": "İletişim"
+    },
+    {
+     "unite": 10,
+     "ad": "Derslerimde YZ: Öğrenme Yardımcım",
+     "kazanim": "Yapay zekâyı ödev yaptırmak için değil, anlamadığını sormak ve kendini sınamak için kullanır.",
+     "etkinlikler": [
+      "Fen konusunu sade anlattırıyoruz",
+      "Bize soru sorsun, biz cevaplayalım",
+      "Cevabı ders kitabıyla kontrol ediyoruz"
+     ],
+     "deger": "Akademik dürüstlük"
+    },
+    {
+     "unite": 11,
+     "ad": "YZ ve Etik",
+     "kazanim": "Önyargı, gizlilik ve telif kavramlarını tartışır.",
+     "etkinlikler": [
+      "Vaka tartışması",
+      "Kurallar",
+      "Poster"
+     ],
+     "deger": "Etik · Sorumluluk"
+    },
+    {
+     "unite": 12,
+     "ad": "YZ Projesi ve Sunum",
+     "kazanim": "Bir sorunu yapay zekâyla çözen fikir geliştirip sunar.",
+     "etkinlikler": [
+      "Problem ve plan",
+      "Model ya da poster",
+      "Sunum ve geri bildirim"
+     ],
+     "deger": "Problem çözme · Sunum"
+    }
+   ],
+   "akil": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Zekâ Oyunları",
+     "kazanim": "Oyun türlerini ve kurallarını tanır.",
+     "etkinlikler": [
+      "Oyun istasyonları",
+      "Kurallar",
+      "Isınma"
+     ],
+     "deger": "Kural takibi"
+    },
+    {
+     "unite": 2,
+     "ad": "Dikkat ve Hız",
+     "kazanim": "Dikkat ve algı hızını geliştirir.",
+     "etkinlikler": [
+      "SET oyunu",
+      "Farkı bul",
+      "Süreli görev"
+     ],
+     "deger": "Dikkat"
+    },
+    {
+     "unite": 3,
+     "ad": "Hafıza Teknikleri",
+     "kazanim": "Hafıza stratejisi kullanır.",
+     "etkinlikler": [
+      "Hikâye zinciri",
+      "Kart hafıza",
+      "Tekrar"
+     ],
+     "deger": "Hafıza"
+    },
+    {
+     "unite": 4,
+     "ad": "Sayısal Örüntüler",
+     "kazanim": "Sayı dizilerinin kuralını bulur.",
+     "etkinlikler": [
+      "Eksik sayı",
+      "Kural bul",
+      "Kendi dizini yaz"
+     ],
+     "deger": "Örüntü tanıma"
+    },
+    {
+     "unite": 5,
+     "ad": "Sudoku",
+     "kazanim": "4x4 ve 6x6 sudoku çözer.",
+     "etkinlikler": [
+      "Mini sudoku",
+      "Strateji",
+      "Yarış"
+     ],
+     "deger": "Mantıksal düşünme"
+    },
+    {
+     "unite": 6,
+     "ad": "KenKen ve İşlem Bulmacaları",
+     "kazanim": "İşlem ve mantığı birleştirir.",
+     "etkinlikler": [
+      "KenKen",
+      "İşlem bulmacası",
+      "Kendi bulmacan"
+     ],
+     "deger": "Matematiksel düşünme"
+    },
+    {
+     "unite": 7,
+     "ad": "Tangram ve Pentomino",
+     "kazanim": "Parçalarla karmaşık şekiller kurar.",
+     "etkinlikler": [
+      "Tangram",
+      "Pentomino",
+      "Tasarım"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 8,
+     "ad": "Mantık Izgaraları",
+     "kazanim": "Kim–nerede ızgarası çözer.",
+     "etkinlikler": [
+      "Mantık ızgarası",
+      "Eşli çözüm",
+      "Kendi ızgaran"
+     ],
+     "deger": "Tümdengelim"
+    },
+    {
+     "unite": 9,
+     "ad": "Strateji Oyunları",
+     "kazanim": "Mangala ve reversi ile strateji kurar.",
+     "etkinlikler": [
+      "Mangala",
+      "Reversi",
+      "Turnuva"
+     ],
+     "deger": "Strateji"
+    },
+    {
+     "unite": 10,
+     "ad": "Uzamsal Zekâ",
+     "kazanim": "Küp ve katlama problemlerini çözer.",
+     "etkinlikler": [
+      "Küp açınımı",
+      "Kâğıt katlama",
+      "Yarış"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 11,
+     "ad": "Bulmaca Maratonu",
+     "kazanim": "Farklı bulmaca türlerini çözer.",
+     "etkinlikler": [
+      "İstasyonlar",
+      "Takım",
+      "Puan"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 12,
+     "ad": "Zekâ Oyunları Turnuvası",
+     "kazanim": "Turnuvada stratejik oynar.",
+     "etkinlikler": [
+      "Turnuva",
+      "Final",
+      "Ödül"
+     ],
+     "deger": "Sporcu ahlakı"
+    }
+   ]
+  },
+  "56": {
+   "robokod": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Dijital Dünyada Üretmek",
+     "kazanim": "Üretici teknoloji kullanıcısı olmanın önemini açıklar.",
+     "etkinlikler": [
+      "Tüketici–üretici tartışması",
+      "Atölye sözleşmesi",
+      "Yıl hedefi"
+     ],
+     "deger": "Dijital vatandaşlık"
+    },
+    {
+     "unite": 2,
+     "ad": "Problem Çözme ve Ayrıştırma",
+     "kazanim": "Karmaşık problemi alt problemlere ayırır.",
+     "etkinlikler": [
+      "Problem parçalama",
+      "Akış şeması",
+      "Sözde kod"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 3,
+     "ad": "Scratch ile İleri Animasyon",
+     "kazanim": "Çoklu kukla ve mesajlaşma kullanır.",
+     "etkinlikler": [
+      "Mesaj yayınla",
+      "Çoklu kukla",
+      "Animasyon filmi"
+     ],
+     "deger": "Algoritmik düşünme"
+    },
+    {
+     "unite": 4,
+     "ad": "İç İçe Döngü ve Koşullar",
+     "kazanim": "İç içe yapıları kurar.",
+     "etkinlikler": [
+      "İç içe döngü desenleri",
+      "Koşullu döngü",
+      "Mini oyun"
+     ],
+     "deger": "Mantıksal düşünme"
+    },
+    {
+     "unite": 5,
+     "ad": "Bilgisayar ve Tablet ile Verimli Çalışma",
+     "kazanim": "Dosya ve klasör düzeni kurar, bulutu ve paylaşımı güvenle kullanır, akıllı tahtada sunum yapar.",
+     "etkinlikler": [
+      "Klasör düzeni ve dosya adlandırma",
+      "Bulut, paylaşım ve güvenli oturum",
+      "Akıllı tahtada sunum ve ekran paylaşımı"
+     ],
+     "deger": "Dijital okuryazarlık · Sorumluluk"
+    },
+    {
+     "unite": 6,
+     "ad": "Değişkenler ve Listeler",
+     "kazanim": "Değişken ve liste ile veri yönetir.",
+     "etkinlikler": [
+      "Skor ve can",
+      "Listeyle soru bankası",
+      "Quiz oyunu"
+     ],
+     "deger": "Veri okuryazarlığı"
+    },
+    {
+     "unite": 7,
+     "ad": "Fonksiyonlar (Kendi Bloğum)",
+     "kazanim": "Tekrar eden işi fonksiyonla paketler.",
+     "etkinlikler": [
+      "Kendi blok",
+      "Parametre",
+      "Desen üretici"
+     ],
+     "deger": "Soyutlama"
+    },
+    {
+     "unite": 8,
+     "ad": "Oyun Projesi",
+     "kazanim": "Kurallı bir oyunu tasarlayıp geliştirir.",
+     "etkinlikler": [
+      "Oyun tasarım belgesi",
+      "Geliştirme",
+      "Akran testi"
+     ],
+     "deger": "Tasarım"
+    },
+    {
+     "unite": 9,
+     "ad": "micro:bit ve MakeCode",
+     "kazanim": "Girdi–çıktı ile fiziksel hesaplama yapar (simülatör).",
+     "etkinlikler": [
+      "LED ile ifade",
+      "Buton olayı",
+      "Adım sayar"
+     ],
+     "deger": "Fiziksel hesaplama"
+    },
+    {
+     "unite": 10,
+     "ad": "Sensörlerle Robotik Görevler",
+     "kazanim": "Sensör verisine göre karar veren robot görevini planlayıp kodlar.",
+     "etkinlikler": [
+      "Işık ve sıcaklık sensörü",
+      "Robot Lab görevleri",
+      "Takım yarışması"
+     ],
+     "deger": "Sistem düşüncesi · Problem çözme"
+    },
+    {
+     "unite": 11,
+     "ad": "Python'a Giriş",
+     "kazanim": "Temel Python komutlarını yazar.",
+     "etkinlikler": [
+      "print ve değişken",
+      "Döngü",
+      "Basit hesap makinesi"
+     ],
+     "deger": "Dijital okuryazarlık"
+    },
+    {
+     "unite": 12,
+     "ad": "Proje Sergisi",
+     "kazanim": "Projesini tanıtır, geri bildirimle geliştirir.",
+     "etkinlikler": [
+      "Proje",
+      "Sunum",
+      "Sergi"
+     ],
+     "deger": "Sunum · Özgüven"
+    }
+   ],
+   "satranc": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Satranç ve Düşünme",
+     "kazanim": "Satrancın düşünme becerilerine katkısını açıklar.",
+     "etkinlikler": [
+      "Tartışma",
+      "Seviye belirleme oyunu",
+      "Hedef"
+     ],
+     "deger": "Üst biliş"
+    },
+    {
+     "unite": 2,
+     "ad": "Açılış Planları",
+     "kazanim": "Açılışta plan ve gelişim yapar.",
+     "etkinlikler": [
+      "İtalyan açılışı",
+      "Merkez mücadelesi",
+      "Oyun"
+     ],
+     "deger": "Stratejik düşünme"
+    },
+    {
+     "unite": 3,
+     "ad": "Taktik Motifler I",
+     "kazanim": "Çatal, şiş ve bağlama motiflerini birleştirir.",
+     "etkinlikler": [
+      "Karma bulmacalar",
+      "Süreli çözüm",
+      "Oyun"
+     ],
+     "deger": "Örüntü tanıma"
+    },
+    {
+     "unite": 4,
+     "ad": "Taktik Motifler II",
+     "kazanim": "Açılan saldırı ve saptırmayı kullanır.",
+     "etkinlikler": [
+      "Bulmaca istasyonu",
+      "Eşli çözüm",
+      "Oyun"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 5,
+     "ad": "Kombinasyon Hesabı",
+     "kazanim": "2-3 hamlelik hesap yapar.",
+     "etkinlikler": [
+      "Hesap bulmacaları",
+      "Aday hamle",
+      "Oyun"
+     ],
+     "deger": "Hesaplama"
+    },
+    {
+     "unite": 6,
+     "ad": "Oyun Ortası Planı",
+     "kazanim": "Zayıf kare ve plan belirler.",
+     "etkinlikler": [
+      "Pozisyon analizi",
+      "Plan yazma",
+      "Oyun"
+     ],
+     "deger": "Planlama"
+    },
+    {
+     "unite": 7,
+     "ad": "Taş Aktivitesi",
+     "kazanim": "Taşları aktif karelere yerleştirir.",
+     "etkinlikler": [
+      "İyi–kötü taş",
+      "Pozisyon oyunu",
+      "Analiz"
+     ],
+     "deger": "Değerlendirme"
+    },
+    {
+     "unite": 8,
+     "ad": "Oyun Sonu Teknikleri",
+     "kazanim": "Kale ve piyon oyun sonlarını uygular.",
+     "etkinlikler": [
+      "Temel kale oyun sonları",
+      "Uygulama",
+      "Yarış"
+     ],
+     "deger": "Teknik beceri"
+    },
+    {
+     "unite": 9,
+     "ad": "Hızlı Satranç ve Süre",
+     "kazanim": "Süreyi verimli kullanır.",
+     "etkinlikler": [
+      "Saat kullanımı",
+      "Hızlı oyun",
+      "Değerlendirme"
+     ],
+     "deger": "Zaman yönetimi"
+    },
+    {
+     "unite": 10,
+     "ad": "Ünlü Oyunlar",
+     "kazanim": "Ünlü bir oyunu analiz eder.",
+     "etkinlikler": [
+      "Oyun izleme",
+      "Tartışma",
+      "Kendi yorumun"
+     ],
+     "deger": "Eleştirel düşünme"
+    },
+    {
+     "unite": 11,
+     "ad": "Kendi Oyun Analizim",
+     "kazanim": "Oyununu analiz ederek gelişim planı yapar.",
+     "etkinlikler": [
+      "Hata defteri",
+      "Motorla kontrol",
+      "Hedef"
+     ],
+     "deger": "Öz değerlendirme"
+    },
+    {
+     "unite": 12,
+     "ad": "Okul Turnuvası",
+     "kazanim": "Turnuvada sporcu ahlakıyla oynar.",
+     "etkinlikler": [
+      "Turnuva",
+      "Final",
+      "Ödül"
+     ],
+     "deger": "Sporcu ahlakı"
+    }
+   ],
+   "yz": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: YZ ve Toplum",
+     "kazanim": "YZ'nin toplumdaki etkilerini tartışır.",
+     "etkinlikler": [
+      "Örnek vakalar",
+      "Tartışma",
+      "Yıl hedefi"
+     ],
+     "deger": "Dijital vatandaşlık"
+    },
+    {
+     "unite": 2,
+     "ad": "Veri Okuryazarlığı",
+     "kazanim": "Veri toplar, düzenler ve görselleştirir.",
+     "etkinlikler": [
+      "Veri seti",
+      "Tablo",
+      "Grafik"
+     ],
+     "deger": "Veri okuryazarlığı"
+    },
+    {
+     "unite": 3,
+     "ad": "Makine Öğrenmesi Türleri",
+     "kazanim": "Denetimli ve denetimsiz öğrenmeyi karşılaştırır.",
+     "etkinlikler": [
+      "Kartlarla ayırt et",
+      "Örnek",
+      "Tartışma"
+     ],
+     "deger": "Kavramsal düşünme"
+    },
+    {
+     "unite": 4,
+     "ad": "Görüntü Modeli Projesi",
+     "kazanim": "Görüntü modeli eğitip doğruluğunu ölçer.",
+     "etkinlikler": [
+      "Veri seti",
+      "Eğit",
+      "Doğruluk ölç"
+     ],
+     "deger": "Model kavramı"
+    },
+    {
+     "unite": 5,
+     "ad": "Ses ve Poz Modelleri",
+     "kazanim": "Ses ve poz modelleriyle etkileşimli uygulama yapar.",
+     "etkinlikler": [
+      "Ses modeli",
+      "Poz modeli",
+      "Uygulama"
+     ],
+     "deger": "Deneme"
+    },
+    {
+     "unite": 6,
+     "ad": "YZ Asistanları: ChatGPT, Gemini, Claude",
+     "kazanim": "Sohbet botlarının nasıl çalıştığını, güçlü ve zayıf yönlerini ve yaş kurallarını açıklar.",
+     "etkinlikler": [
+      "Öğretmen ekranında üç asistana aynı soru",
+      "Cevapları puanlama: doğru, eksik, kaynak",
+      "Yaş kuralları ve aile izni"
+     ],
+     "deger": "Dijital vatandaşlık"
+    },
+    {
+     "unite": 7,
+     "ad": "Üretici YZ ve Prompt",
+     "kazanim": "Etkili prompt yazar, çıktıyı değerlendirir.",
+     "etkinlikler": [
+      "Prompt denemeleri",
+      "Karşılaştır",
+      "Doğrula"
+     ],
+     "deger": "Eleştirel düşünme"
+    },
+    {
+     "unite": 8,
+     "ad": "YZ ile Oyun (ML4Kids)",
+     "kazanim": "Modeli bir oyuna entegre eder.",
+     "etkinlikler": [
+      "Proje",
+      "Kodlama",
+      "Test"
+     ],
+     "deger": "Tasarım"
+    },
+    {
+     "unite": 9,
+     "ad": "Derslerimde YZ: Çalışma Arkadaşım",
+     "kazanim": "Yapay zekâyı konu tekrarı, örnek bulma ve kendini sınama için doğru kullanır.",
+     "etkinlikler": [
+      "Matematik: cevap değil adım adım ipucu",
+      "Fen ve Sosyal: sade anlatım ve 5 soruluk test",
+      "Türkçe ve İngilizce: kelime ve cümle alıştırması"
+     ],
+     "deger": "Öz düzenleme"
+    },
+    {
+     "unite": 10,
+     "ad": "Doğrula, Kendin Üret",
+     "kazanim": "Yapay zekâ cevabını kaynakla doğrular, ödevde aldığı yardımı açıkça belirtir.",
+     "etkinlikler": [
+      "Uydurma cevabı yakala",
+      "İki kaynakla doğrulama",
+      "“Yapay zekâdan şu yardımı aldım” notu"
+     ],
+     "deger": "Akademik dürüstlük"
+    },
+    {
+     "unite": 11,
+     "ad": "Önyargı, Gizlilik ve Güvenlik",
+     "kazanim": "Modeldeki önyargıyı fark eder, yapay zekâyla kişisel veri paylaşmaz.",
+     "etkinlikler": [
+      "Önyargılı veri deneyi",
+      "Ne anlatılmaz? senaryoları",
+      "Gizlilik kurallarım"
+     ],
+     "deger": "Etik · Sorumluluk"
+    },
+    {
+     "unite": 12,
+     "ad": "YZ Projesi ve Sergi",
+     "kazanim": "Gerçek bir soruna yapay zekâ çözümü tasarlayıp sunar.",
+     "etkinlikler": [
+      "Problem ve prototip",
+      "Test ve iyileştirme",
+      "Sergi ve geri bildirim"
+     ],
+     "deger": "Problem çözme · Sunum"
+    }
+   ],
+   "akil": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Düşünme Becerileri",
+     "kazanim": "Farklı düşünme türlerini tanır.",
+     "etkinlikler": [
+      "Isınma bulmacası",
+      "Tartışma",
+      "Hedef"
+     ],
+     "deger": "Üst biliş"
+    },
+    {
+     "unite": 2,
+     "ad": "Akıl Yürütme",
+     "kazanim": "Tümevarım ve tümdengelim uygular.",
+     "etkinlikler": [
+      "Mantık soruları",
+      "Kural bulma",
+      "Tartışma"
+     ],
+     "deger": "Mantıksal düşünme"
+    },
+    {
+     "unite": 3,
+     "ad": "Sudoku (Orta–Zor)",
+     "kazanim": "Gelişmiş sudoku stratejisi kullanır.",
+     "etkinlikler": [
+      "Aday sayılar",
+      "Süreli çözüm",
+      "Yarış"
+     ],
+     "deger": "Analitik düşünme"
+    },
+    {
+     "unite": 4,
+     "ad": "Mantık Izgaraları",
+     "kazanim": "Çok değişkenli ızgara çözer.",
+     "etkinlikler": [
+      "Izgara",
+      "Eşli çözüm",
+      "Kendi sorun"
+     ],
+     "deger": "Tümdengelim"
+    },
+    {
+     "unite": 5,
+     "ad": "Uzamsal Problemler",
+     "kazanim": "3B düşünme problemlerini çözer.",
+     "etkinlikler": [
+      "Küp sayma",
+      "Açınım",
+      "Döndürme"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 6,
+     "ad": "Sayı Bulmacaları",
+     "kazanim": "KenKen ve Kakuro çözer.",
+     "etkinlikler": [
+      "KenKen",
+      "Kakuro",
+      "Yarış"
+     ],
+     "deger": "Matematiksel düşünme"
+    },
+    {
+     "unite": 7,
+     "ad": "Strateji ve Oyun Teorisi",
+     "kazanim": "Kazanma stratejisini analiz eder.",
+     "etkinlikler": [
+      "Nim stratejisi",
+      "Mangala",
+      "Analiz"
+     ],
+     "deger": "Stratejik düşünme"
+    },
+    {
+     "unite": 8,
+     "ad": "Hafıza ve Dikkat",
+     "kazanim": "Çalışma belleğini geliştirir.",
+     "etkinlikler": [
+      "N-geri oyunu",
+      "Hafıza sarayı",
+      "Tekrar"
+     ],
+     "deger": "Hafıza"
+    },
+    {
+     "unite": 9,
+     "ad": "Yaratıcı Düşünme",
+     "kazanim": "Farklı çözüm yolları üretir.",
+     "etkinlikler": [
+      "Alternatif kullanımlar",
+      "Beyin fırtınası",
+      "Sunum"
+     ],
+     "deger": "Yaratıcılık"
+    },
+    {
+     "unite": 10,
+     "ad": "Eleştirel Düşünme",
+     "kazanim": "Kanıt ve neden-sonuç ilişkisi kurar.",
+     "etkinlikler": [
+      "Senaryo",
+      "Yanıltıcı soru",
+      "Tartışma"
+     ],
+     "deger": "Eleştirel düşünme"
+    },
+    {
+     "unite": 11,
+     "ad": "Bulmaca Tasarımı",
+     "kazanim": "Kendi bulmacasını tasarlar.",
+     "etkinlikler": [
+      "Tasarım",
+      "Test",
+      "Paylaşım"
+     ],
+     "deger": "Yaratıcılık"
+    },
+    {
+     "unite": 12,
+     "ad": "Zekâ Oyunları Şampiyonası",
+     "kazanim": "Turnuvada strateji uygular.",
+     "etkinlikler": [
+      "Turnuva",
+      "Final",
+      "Ödül"
+     ],
+     "deger": "Sporcu ahlakı"
+    }
+   ]
+  },
+  "78": {
+   "robokod": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Teknoloji ve Gelecek",
+     "kazanim": "Kodlamanın meslekler ve toplum üzerindeki etkisini tartışır.",
+     "etkinlikler": [
+      "Geleceğin meslekleri",
+      "Atölye sözleşmesi",
+      "Yıl proje fikri"
+     ],
+     "deger": "Dijital vatandaşlık"
+    },
+    {
+     "unite": 2,
+     "ad": "Algoritma Tasarımı ve Verimlilik",
+     "kazanim": "Farklı çözümleri verimliliğe göre karşılaştırır.",
+     "etkinlikler": [
+      "Kartla sıralama algoritmaları",
+      "Adım sayma",
+      "Sözde kod"
+     ],
+     "deger": "Analitik düşünme"
+    },
+    {
+     "unite": 3,
+     "ad": "Python Temelleri",
+     "kazanim": "Değişken, veri tipi ve girdi–çıktı kullanır.",
+     "etkinlikler": [
+      "input ve print",
+      "Tip dönüşümü",
+      "Mini hesaplayıcı"
+     ],
+     "deger": "Dijital okuryazarlık"
+    },
+    {
+     "unite": 4,
+     "ad": "Koşullar ve Mantıksal Operatörler",
+     "kazanim": "and, or, not ile karar yapıları kurar.",
+     "etkinlikler": [
+      "Not hesaplayıcı",
+      "Şifre kontrolü",
+      "Karar ağacı"
+     ],
+     "deger": "Mantıksal düşünme"
+    },
+    {
+     "unite": 5,
+     "ad": "Bilgisayarı Etkin Kullanma: Dosya, Bulut, Sunum",
+     "kazanim": "Dosya yönetimi, kısayollar, bulut depolama ve sunum araçlarını verimli ve güvenli kullanır.",
+     "etkinlikler": [
+      "Dosya yönetimi ve klavye kısayolları",
+      "Bulutta ortak çalışma ve güvenli paylaşım",
+      "Akıllı tahtada etkili sunum"
+     ],
+     "deger": "Verimlilik · Dijital vatandaşlık"
+    },
+    {
+     "unite": 6,
+     "ad": "Döngüler (for ve while)",
+     "kazanim": "Döngülerle tekrar eden işlemleri otomatikleştirir.",
+     "etkinlikler": [
+      "Çarpım tablosu",
+      "Tahmin oyunu",
+      "Desen"
+     ],
+     "deger": "Otomasyon"
+    },
+    {
+     "unite": 7,
+     "ad": "Listeler ve Veri İşleme",
+     "kazanim": "Liste ile veri toplar ve filtreler.",
+     "etkinlikler": [
+      "Sınıf verisi",
+      "Ortalama bulma",
+      "Sıralama"
+     ],
+     "deger": "Veri okuryazarlığı"
+    },
+    {
+     "unite": 8,
+     "ad": "Fonksiyonlar ve Modüler Kod",
+     "kazanim": "Fonksiyonlarla kodu modüllere ayırır.",
+     "etkinlikler": [
+      "Fonksiyon yaz",
+      "Parametre ve dönüş",
+      "Kod düzenleme"
+     ],
+     "deger": "Soyutlama"
+    },
+    {
+     "unite": 9,
+     "ad": "Web'e Giriş (HTML/CSS)",
+     "kazanim": "Basit bir web sayfası tasarlar.",
+     "etkinlikler": [
+      "HTML iskeleti",
+      "CSS ile stil",
+      "Kişisel sayfa"
+     ],
+     "deger": "Tasarım"
+    },
+    {
+     "unite": 10,
+     "ad": "Fiziksel Hesaplama ve Sensörler",
+     "kazanim": "Sensör verisini işleyen devre ve program tasarlar.",
+     "etkinlikler": [
+      "micro:bit veya Arduino simülatörü",
+      "Sensör okuma",
+      "Alarm sistemi"
+     ],
+     "deger": "Sistem düşüncesi"
+    },
+    {
+     "unite": 11,
+     "ad": "Robotik ve Otonom Sistemler",
+     "kazanim": "Otonom davranışın mantığını açıklar ve simüle eder.",
+     "etkinlikler": [
+      "Engelden kaçma mantığı",
+      "Robot Lab zor görevler",
+      "Rota planlama"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 12,
+     "ad": "Takım Projesi, Sunum ve Portfolyo",
+     "kazanim": "Problem–tasarım–test döngüsüyle ürün geliştirir, sunar ve dijital portfolyosuna ekler.",
+     "etkinlikler": [
+      "Problem ve prototip",
+      "Test ve iyileştirme",
+      "Sunum ve portfolyo"
+     ],
+     "deger": "İş birliği · Sunum"
+    }
+   ],
+   "satranc": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Stratejik Düşünme",
+     "kazanim": "Stratejik düşünmenin hayattaki yerini tartışır.",
+     "etkinlikler": [
+      "Tartışma",
+      "Seviye maçı",
+      "Hedef belirleme"
+     ],
+     "deger": "Üst biliş"
+    },
+    {
+     "unite": 2,
+     "ad": "Açılış Repertuvarı",
+     "kazanim": "Kendine uygun açılış seçer.",
+     "etkinlikler": [
+      "Açılış türleri",
+      "Repertuvar kartı",
+      "Oyun"
+     ],
+     "deger": "Planlama"
+    },
+    {
+     "unite": 3,
+     "ad": "İleri Taktik",
+     "kazanim": "Karmaşık kombinasyonları çözer.",
+     "etkinlikler": [
+      "Zor bulmacalar",
+      "Süreli yarış",
+      "Analiz"
+     ],
+     "deger": "Hesaplama"
+    },
+    {
+     "unite": 4,
+     "ad": "Pozisyonel Oyun",
+     "kazanim": "Pozisyonu değerlendirip plan kurar.",
+     "etkinlikler": [
+      "Piyon yapısı",
+      "Açık hat",
+      "Oyun"
+     ],
+     "deger": "Değerlendirme"
+    },
+    {
+     "unite": 5,
+     "ad": "Hesaplama ve Aday Hamle",
+     "kazanim": "Aday hamleleri sistemli değerlendirir.",
+     "etkinlikler": [
+      "Aday hamle tablosu",
+      "Karar ağacı",
+      "Oyun"
+     ],
+     "deger": "Analitik düşünme"
+    },
+    {
+     "unite": 6,
+     "ad": "Saldırı ve Savunma",
+     "kazanim": "Şah saldırısı ve savunmasını planlar.",
+     "etkinlikler": [
+      "Saldırı kalıpları",
+      "Savunma",
+      "Oyun"
+     ],
+     "deger": "Stratejik düşünme"
+    },
+    {
+     "unite": 7,
+     "ad": "Oyun Sonu Ustalığı",
+     "kazanim": "Kale oyun sonlarında teknik uygular.",
+     "etkinlikler": [
+      "Lucena ve Philidor",
+      "Uygulama",
+      "Yarış"
+     ],
+     "deger": "Teknik beceri"
+    },
+    {
+     "unite": 8,
+     "ad": "Satranç ve Karar Verme",
+     "kazanim": "Baskı altında karar verme stratejisi geliştirir.",
+     "etkinlikler": [
+      "Süreli pozisyon",
+      "Duygu yönetimi",
+      "Tartışma"
+     ],
+     "deger": "Öz düzenleme"
+    },
+    {
+     "unite": 9,
+     "ad": "Tarihte Strateji",
+     "kazanim": "Tarihî stratejiler ile satranç arasında bağ kurar.",
+     "etkinlikler": [
+      "Tarih vakası",
+      "Neden-sonuç",
+      "Sunum"
+     ],
+     "deger": "Disiplinler arası"
+    },
+    {
+     "unite": 10,
+     "ad": "Usta Oyunu Analizi",
+     "kazanim": "Usta oyunlarını yorumlar.",
+     "etkinlikler": [
+      "İzleme",
+      "Analiz",
+      "Yorum yazma"
+     ],
+     "deger": "Eleştirel düşünme"
+    },
+    {
+     "unite": 11,
+     "ad": "Gelişim Planım",
+     "kazanim": "Kendi oyununu analiz edip hedef koyar.",
+     "etkinlikler": [
+      "Hata defteri",
+      "Motor analizi",
+      "Plan"
+     ],
+     "deger": "Öz değerlendirme"
+    },
+    {
+     "unite": 12,
+     "ad": "Okul Şampiyonası",
+     "kazanim": "Turnuvada stratejik ve centilmence oynar.",
+     "etkinlikler": [
+      "Turnuva",
+      "Final",
+      "Ödül"
+     ],
+     "deger": "Sporcu ahlakı"
+    }
+   ],
+   "yz": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: YZ Okuryazarlığı",
+     "kazanim": "YZ okuryazarlığının önemini açıklar.",
+     "etkinlikler": [
+      "Vaka",
+      "Tartışma",
+      "Yıl projesi fikri"
+     ],
+     "deger": "Dijital vatandaşlık"
+    },
+    {
+     "unite": 2,
+     "ad": "Veri Bilimi Temelleri",
+     "kazanim": "Veri setini analiz edip yorumlar.",
+     "etkinlikler": [
+      "Veri seti",
+      "Ortalama ve dağılım",
+      "Grafik"
+     ],
+     "deger": "Veri okuryazarlığı"
+    },
+    {
+     "unite": 3,
+     "ad": "Makine Öğrenmesi Süreci",
+     "kazanim": "Veri–eğitim–test–değerlendirme sürecini uygular.",
+     "etkinlikler": [
+      "Süreç şeması",
+      "Model eğit",
+      "Doğruluk"
+     ],
+     "deger": "Sistem düşüncesi"
+    },
+    {
+     "unite": 4,
+     "ad": "Sinir Ağlarının Mantığı",
+     "kazanim": "Basit sinir ağının öğrenme mantığını açıklar.",
+     "etkinlikler": [
+      "TensorFlow Playground",
+      "Deney",
+      "Yorum"
+     ],
+     "deger": "Kavramsal düşünme"
+    },
+    {
+     "unite": 5,
+     "ad": "Görüntü ve Ses Modelleri",
+     "kazanim": "Çok sınıflı model eğitip değerlendirir.",
+     "etkinlikler": [
+      "Veri seti",
+      "Eğit",
+      "Hata tablosu"
+     ],
+     "deger": "Analitik düşünme"
+    },
+    {
+     "unite": 6,
+     "ad": "YZ Asistanları: ChatGPT, Gemini, Claude",
+     "kazanim": "Büyük dil modellerinin metni nasıl ürettiğini, neden yanılabileceğini ve kullanım kurallarını açıklar.",
+     "etkinlikler": [
+      "Sonraki kelimeyi tahmin oyunu",
+      "Üç asistanı karşılaştırma",
+      "Yaş, gizlilik ve kullanım kuralları"
+     ],
+     "deger": "Dijital vatandaşlık"
+    },
+    {
+     "unite": 7,
+     "ad": "Prompt Mühendisliği",
+     "kazanim": "Rol, bağlam ve biçim içeren prompt yazar.",
+     "etkinlikler": [
+      "Prompt şablonu",
+      "Karşılaştırma",
+      "Doğrulama"
+     ],
+     "deger": "Eleştirel düşünme"
+    },
+    {
+     "unite": 8,
+     "ad": "Derslerimde YZ: Kişisel Çalışma Asistanım",
+     "kazanim": "Yapay zekâyı konu tekrarı, soru üretme ve hata analizi için kullanır, cevabı kaynakla doğrular.",
+     "etkinlikler": [
+      "Matematik: çözümümü kontrol ettiriyorum",
+      "Fen ve Sosyal: özet ve kendini sınama testi",
+      "İngilizce: yazma ve konuşma pratiği"
+     ],
+     "deger": "Öz düzenleme"
+    },
+    {
+     "unite": 9,
+     "ad": "Günlük Hayatta YZ: Planla, Araştır, Üret",
+     "kazanim": "Yapay zekâyı plan yapma, araştırma ve sunum hazırlamada sorumlu biçimde kullanır.",
+     "etkinlikler": [
+      "Haftalık çalışma planı",
+      "Araştırma ve kaynak doğrulama",
+      "Sunum taslağı"
+     ],
+     "deger": "Verimlilik · Sorumluluk"
+    },
+    {
+     "unite": 10,
+     "ad": "Etik, Önyargı ve Telif",
+     "kazanim": "Etik ikilemleri tartışıp ilke önerir.",
+     "etkinlikler": [
+      "Vaka analizi",
+      "Münazara",
+      "İlke listesi"
+     ],
+     "deger": "Etik"
+    },
+    {
+     "unite": 11,
+     "ad": "YZ ve Meslekler",
+     "kazanim": "YZ'nin meslekleri nasıl değiştirdiğini araştırır.",
+     "etkinlikler": [
+      "Araştırma",
+      "Röportaj",
+      "Sunum"
+     ],
+     "deger": "Kariyer farkındalığı"
+    },
+    {
+     "unite": 12,
+     "ad": "Uçtan Uca YZ Projesi ve Sunum",
+     "kazanim": "Bir problemi yapay zekâyla uçtan uca çözüp sunar ve portfolyosuna ekler.",
+     "etkinlikler": [
+      "Problem ve model",
+      "Uygulama ve test",
+      "Sunum ve portfolyo"
+     ],
+     "deger": "Problem çözme · Sunum"
+    }
+   ],
+   "akil": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Üst Düzey Düşünme",
+     "kazanim": "Kendi düşünme sürecini fark eder.",
+     "etkinlikler": [
+      "Isınma",
+      "Düşünme günlüğü",
+      "Hedef"
+     ],
+     "deger": "Üst biliş"
+    },
+    {
+     "unite": 2,
+     "ad": "Mantıksal Akıl Yürütme",
+     "kazanim": "Karmaşık mantık problemlerini çözer.",
+     "etkinlikler": [
+      "Mantık soruları",
+      "Kanıtla",
+      "Tartışma"
+     ],
+     "deger": "Tümdengelim"
+    },
+    {
+     "unite": 3,
+     "ad": "İleri Sudoku ve Kakuro",
+     "kazanim": "İleri teknikleri uygular.",
+     "etkinlikler": [
+      "Teknik",
+      "Süreli çözüm",
+      "Yarış"
+     ],
+     "deger": "Analitik düşünme"
+    },
+    {
+     "unite": 4,
+     "ad": "Uzamsal Zekâ",
+     "kazanim": "3B döndürme ve açınım problemlerini çözer.",
+     "etkinlikler": [
+      "Döndürme",
+      "Açınım",
+      "Yarış"
+     ],
+     "deger": "Uzamsal düşünme"
+    },
+    {
+     "unite": 5,
+     "ad": "Oyun Teorisi ve Strateji",
+     "kazanim": "Stratejik karar verme modellerini tartışır.",
+     "etkinlikler": [
+      "Basit mahkûm ikilemi",
+      "Nim",
+      "Analiz"
+     ],
+     "deger": "Stratejik düşünme"
+    },
+    {
+     "unite": 6,
+     "ad": "Algoritmik Bulmacalar",
+     "kazanim": "Hanoi kulesi gibi algoritmik bulmacalar çözer.",
+     "etkinlikler": [
+      "Hanoi kulesi",
+      "Sıralama bulmacası",
+      "Genelleme"
+     ],
+     "deger": "Algoritmik düşünme"
+    },
+    {
+     "unite": 7,
+     "ad": "Olasılık ve Tahmin",
+     "kazanim": "Olasılıkla tahmin stratejisi kurar.",
+     "etkinlikler": [
+      "Zar deneyi",
+      "Tahmin oyunu",
+      "Tartışma"
+     ],
+     "deger": "Matematiksel düşünme"
+    },
+    {
+     "unite": 8,
+     "ad": "İleri Hafıza Teknikleri",
+     "kazanim": "İleri hafıza tekniklerini uygular.",
+     "etkinlikler": [
+      "Hafıza sarayı",
+      "Kodlama",
+      "Test"
+     ],
+     "deger": "Hafıza"
+    },
+    {
+     "unite": 9,
+     "ad": "Mantık Yanılgıları",
+     "kazanim": "Mantık hatalarını fark eder.",
+     "etkinlikler": [
+      "Yanıltıcı argümanlar",
+      "Tartışma",
+      "Analiz"
+     ],
+     "deger": "Eleştirel düşünme"
+    },
+    {
+     "unite": 10,
+     "ad": "Yaratıcı Problem Çözme",
+     "kazanim": "Gerçek hayat problemlerine yaratıcı çözüm üretir.",
+     "etkinlikler": [
+      "Vaka",
+      "Beyin fırtınası",
+      "Sunum"
+     ],
+     "deger": "Yaratıcılık"
+    },
+    {
+     "unite": 11,
+     "ad": "Zekâ Oyunu Tasarımı",
+     "kazanim": "Kurallı bir zekâ oyunu tasarlar.",
+     "etkinlikler": [
+      "Tasarım",
+      "Test",
+      "Sunum"
+     ],
+     "deger": "Tasarım"
+    },
+    {
+     "unite": 12,
+     "ad": "Şampiyona ve Değerlendirme",
+     "kazanim": "Turnuvada strateji uygular, gelişimini değerlendirir.",
+     "etkinlikler": [
+      "Turnuva",
+      "Final",
+      "Değerlendirme"
+     ],
+     "deger": "Öz değerlendirme"
+    }
+   ],
+   "kocluk": [
+    {
+     "unite": 1,
+     "ad": "Tanışma & Koçluk Nedir?",
+     "kazanim": "Koçluğun amacını anlar.",
+     "etkinlikler": [
+      "Hedef panosu"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 2,
+     "ad": "Kendini Tanıma: Güçlü/Gelişim",
+     "kazanim": "Öz farkındalık geliştirir.",
+     "etkinlikler": [
+      "Beceri çemberi"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 3,
+     "ad": "Değerlerim ve Motivasyonum",
+     "kazanim": "İçsel motivasyonunu tanır.",
+     "etkinlikler": [
+      "Değer kartları"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 4,
+     "ad": "SMART Hedef Belirleme",
+     "kazanim": "Ölçülebilir hedef yazar.",
+     "etkinlikler": [
+      "Hedef şablonu"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 5,
+     "ad": "Yıllık ve Dönemlik Plan",
+     "kazanim": "Uzun vadeli plan yapar.",
+     "etkinlikler": [
+      "Takvim"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 6,
+     "ad": "Haftalık Program Yapma",
+     "kazanim": "Zamanını planlar.",
+     "etkinlikler": [
+      "Program çıkarma"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 7,
+     "ad": "Önceliklendirme",
+     "kazanim": "Öncelik belirler.",
+     "etkinlikler": [
+      "Eisenhower matrisi"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 8,
+     "ad": "Etkili Çalışma I: Aktif Tekrar",
+     "kazanim": "Aktif hatırlamayı kullanır.",
+     "etkinlikler": [
+      "Aktif tekrar denemesi"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 9,
+     "ad": "Etkili Çalışma II: Aralıklı Tekrar",
+     "kazanim": "Tekrar takvimi kurar.",
+     "etkinlikler": [
+      "Tekrar planı"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 10,
+     "ad": "Not Alma (Cornell)",
+     "kazanim": "Düzenli not alır.",
+     "etkinlikler": [
+      "Cornell uygulaması"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 11,
+     "ad": "Özetleme ve Zihin Haritası",
+     "kazanim": "Bilgiyi düzenler.",
+     "etkinlikler": [
+      "Zihin haritası"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 12,
+     "ad": "Dikkat ve Odak (Pomodoro)",
+     "kazanim": "Odağını yönetir.",
+     "etkinlikler": [
+      "Pomodoro denemesi"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 13,
+     "ad": "Dikkat Dağıtıcılar & Dijital Düzen",
+     "kazanim": "Ortamını düzenler.",
+     "etkinlikler": [
+      "Bildirim düzeni"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 14,
+     "ad": "1. Dönem Değerlendirme",
+     "kazanim": "İlerlemesini gözden geçirir.",
+     "etkinlikler": [
+      "Hedef güncelleme"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 15,
+     "ad": "Hafıza Teknikleri",
+     "kazanim": "Hafıza tekniği uygular.",
+     "etkinlikler": [
+      "Loci/zincir"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 16,
+     "ad": "Okuduğunu Anlama",
+     "kazanim": "Anlama stratejisi kullanır.",
+     "etkinlikler": [
+      "Metin çalışması"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 17,
+     "ad": "Soru Çözme Teknikleri",
+     "kazanim": "Strateji geliştirir.",
+     "etkinlikler": [
+      "Soru tipi analizi"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 18,
+     "ad": "Sınavda Süre Yönetimi",
+     "kazanim": "Süreyi yönetir.",
+     "etkinlikler": [
+      "Süreli deneme"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 19,
+     "ad": "Deneme Analizi ve Hata Defteri",
+     "kazanim": "Hatalarından öğrenir.",
+     "etkinlikler": [
+      "Hata defteri"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 20,
+     "ad": "Konu Eksiği Tespiti ve Telafi",
+     "kazanim": "Eksiklerini planlar.",
+     "etkinlikler": [
+      "Eksik listesi"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 21,
+     "ad": "LGS Sözel Stratejileri",
+     "kazanim": "Sözel yaklaşım kurar.",
+     "etkinlikler": [
+      "Uygulama"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 22,
+     "ad": "LGS Sayısal Stratejileri",
+     "kazanim": "Sayısal yaklaşım kurar.",
+     "etkinlikler": [
+      "Uygulama"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 23,
+     "ad": "Sınav Kaygısıyla Baş Etme",
+     "kazanim": "Kaygıyı yönetir.",
+     "etkinlikler": [
+      "Nefes/gevşeme"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 24,
+     "ad": "Olumlu İç Konuşma",
+     "kazanim": "Zihniyetini yönetir.",
+     "etkinlikler": [
+      "Olumlama kartları"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 25,
+     "ad": "Büyüme Zihniyeti",
+     "kazanim": "Zorluğu fırsat görür.",
+     "etkinlikler": [
+      "“Henüz” dili"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 26,
+     "ad": "Ertelemeyle Baş Etme",
+     "kazanim": "İradeyi güçlendirir.",
+     "etkinlikler": [
+      "2 dakika kuralı"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 27,
+     "ad": "Motivasyonu Sürdürme",
+     "kazanim": "Sürekliliği sağlar.",
+     "etkinlikler": [
+      "Ödül sistemi"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 28,
+     "ad": "Hedef Görselleştirme",
+     "kazanim": "Vizyon oluşturur.",
+     "etkinlikler": [
+      "Vizyon panosu"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 29,
+     "ad": "Uyku ve Dinlenme",
+     "kazanim": "Dinlenmeyi planlar.",
+     "etkinlikler": [
+      "Uyku günlüğü"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 30,
+     "ad": "Beslenme ve Performans",
+     "kazanim": "Sağlıklı rutin kurar.",
+     "etkinlikler": [
+      "Rutin planı"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 31,
+     "ad": "Hareket ve Mola Düzeni",
+     "kazanim": "Enerjisini yönetir.",
+     "etkinlikler": [
+      "Mola planı"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 32,
+     "ad": "Aile ve Akran Desteği",
+     "kazanim": "Destek ağını kullanır.",
+     "etkinlikler": [
+      "İletişim rol oyunu"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 33,
+     "ad": "Yardım İsteme ve Kaynak",
+     "kazanim": "Kaynakları kullanır.",
+     "etkinlikler": [
+      "Kaynak listesi"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 34,
+     "ad": "Genel Tekrar Kampı",
+     "kazanim": "Bütünsel tekrar yapar.",
+     "etkinlikler": [
+      "Tekrar planı"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 35,
+     "ad": "Son Düzlük: Sınav Haftası",
+     "kazanim": "Sınav haftasını planlar.",
+     "etkinlikler": [
+      "Kontrol listesi"
+     ],
+     "deger": "Öz yönetim"
+    },
+    {
+     "unite": 36,
+     "ad": "Değerlendirme ve Gelecek Vizyonu",
+     "kazanim": "Gelişimini değerlendirir.",
+     "etkinlikler": [
+      "Lise/hedef panosu"
+     ],
+     "deger": "Öz yönetim"
+    }
+   ]
+  },
+  "78_8": {
+   "robokod": [
+    {
+     "unite": 1,
+     "ad": "Tanışalım: Teknoloji ve Gelecek",
+     "kazanim": "Kodlamanın meslekler ve toplum üzerindeki etkisini tartışır.",
+     "etkinlikler": [
+      "Geleceğin meslekleri",
+      "Atölye sözleşmesi",
+      "Yıl proje fikri"
+     ],
+     "deger": "Dijital vatandaşlık"
+    },
+    {
+     "unite": 2,
+     "ad": "Algoritma Tasarımı ve Verimlilik",
+     "kazanim": "Farklı çözümleri verimliliğe göre karşılaştırır.",
+     "etkinlikler": [
+      "Kartla sıralama algoritmaları",
+      "Adım sayma",
+      "Sözde kod"
+     ],
+     "deger": "Analitik düşünme"
+    },
+    {
+     "unite": 3,
+     "ad": "Python Temelleri",
+     "kazanim": "Değişken, veri tipi ve girdi–çıktı kullanır.",
+     "etkinlikler": [
+      "input ve print",
+      "Tip dönüşümü",
+      "Mini hesaplayıcı"
+     ],
+     "deger": "Dijital okuryazarlık"
+    },
+    {
+     "unite": 4,
+     "ad": "Koşullar ve Mantıksal Operatörler",
+     "kazanim": "and, or, not ile karar yapıları kurar.",
+     "etkinlikler": [
+      "Not hesaplayıcı",
+      "Şifre kontrolü",
+      "Karar ağacı"
+     ],
+     "deger": "Mantıksal düşünme"
+    },
+    {
+     "unite": 5,
+     "ad": "Döngüler (for ve while)",
+     "kazanim": "Döngülerle tekrar eden işlemleri otomatikleştirir.",
+     "etkinlikler": [
+      "Çarpım tablosu",
+      "Tahmin oyunu",
+      "Desen"
+     ],
+     "deger": "Otomasyon"
+    },
+    {
+     "unite": 6,
+     "ad": "Listeler ve Veri İşleme",
+     "kazanim": "Liste ile veri toplar ve filtreler.",
+     "etkinlikler": [
+      "Sınıf verisi",
+      "Ortalama bulma",
+      "Sıralama"
+     ],
+     "deger": "Veri okuryazarlığı"
+    },
+    {
+     "unite": 7,
+     "ad": "Fonksiyonlar ve Modüler Kod",
+     "kazanim": "Fonksiyonlarla kodu modüllere ayırır.",
+     "etkinlikler": [
+      "Fonksiyon yaz",
+      "Parametre ve dönüş",
+      "Kod düzenleme"
+     ],
+     "deger": "Soyutlama"
+    },
+    {
+     "unite": 8,
+     "ad": "Web'e Giriş (HTML/CSS)",
+     "kazanim": "Basit bir web sayfası tasarlar.",
+     "etkinlikler": [
+      "HTML iskeleti",
+      "CSS ile stil",
+      "Kişisel sayfa"
+     ],
+     "deger": "Tasarım"
+    },
+    {
+     "unite": 9,
+     "ad": "Fiziksel Hesaplama ve Sensörler",
+     "kazanim": "Sensör verisini işleyen devre ve program tasarlar.",
+     "etkinlikler": [
+      "micro:bit veya Arduino simülatörü",
+      "Sensör okuma",
+      "Alarm sistemi"
+     ],
+     "deger": "Sistem düşüncesi"
+    },
+    {
+     "unite": 10,
+     "ad": "Robotik ve Otonom Sistemler",
+     "kazanim": "Otonom davranışın mantığını açıklar ve simüle eder.",
+     "etkinlikler": [
+      "Engelden kaçma mantığı",
+      "Robot Lab zor görevler",
+      "Rota planlama"
+     ],
+     "deger": "Problem çözme"
+    },
+    {
+     "unite": 11,
+     "ad": "Takım Projesi (Tasarım Döngüsü)",
+     "kazanim": "Problem–tasarım–test döngüsüyle ürün geliştirir.",
+     "etkinlikler": [
+      "Problem tanımı",
+      "Prototip",
+      "Test ve iyileştirme"
+     ],
+     "deger": "İş birliği · Girişimcilik"
+    },
+    {
+     "unite": 12,
+     "ad": "Proje Sunumu ve Portfolyo",
+     "kazanim": "Projesini sunar, dijital portfolyo hazırlar.",
+     "etkinlikler": [
+      "Sunum",
+      "Portfolyo",
+      "Değerlendirme"
+     ],
+     "deger": "Sunum · Öz değerlendirme"
+    }
+   ]
+  }
+ }
+}
