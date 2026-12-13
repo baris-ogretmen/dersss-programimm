@@ -11848,7 +11848,7 @@ Zekâ Oyunu Tasarımı|Kurallı bir zekâ oyunu tasarlar.|Tasarım;Test;Sunum|Ta
     const k=String(konu||'').replace(/\s·\s(Keşfet|Uygula|Üret & Paylaş|Keşfediyoruz|Oynuyoruz|Üretiyoruz)$/,'').replace(/^Tanışalım:\s*/,'').trim(),tid=(TR[T]||{}).v;
     const L=(DVS_[tid+'|'+k]||[]).filter(v=>v&&/^[\w-]{11}$/.test(v.v||''));const y=gi===0?'ana':gi<=4?'ilk':'orta';const uy=L.filter(v=>!v.yas||v.yas===y);return (uy.length?uy:L);}catch(e){return [];}};
   function veliEkLinkler(L){const o=[];(L.parts||[]).forEach(p=>{if(!p||p.idx<0)return;const gi=L.gi;let ar=null;
-      try{const u=uygulamalar(p,L.b,gi).find(x=>x&&x.tip==='link'&&!/^🌐/.test(x.ad||''));if(u)ar={url:u.url,ad:u.ad};}catch(e){}
+      try{const u=uygulamalar(p,L.b,gi).find(x=>x&&x.tip==='link'&&!/^(🌐|🤖)/.test(x.ad||''));if(u)ar={url:u.url,ad:u.ad};}catch(e){}
       if(!ar&&ARAC_YEDEK[p.T]){const k=ARAC_YEDEK[p.T](gi);if(ARAC[k])ar={url:ARAC[k][1],ad:ARAC[k][0]};}
       if(ar&&!o.some(x=>x.url===ar.url))o.push({url:ar.url,ad:('🧰 Evde denemek isterseniz: '+ar.ad).slice(0,60),tur:'arac'});
       const v=dvsAl(p.T,p.konu,gi)[0];if(v){const url='https://www.youtube.com/watch?v='+v.v;if(!o.some(x=>x.url===url))o.push({url,ad:('▶️ Konu videosu: '+(()=>{let t=String(v.b||'YouTube').split(/\s[|–-]\s/)[0].trim();if(t.length>(v.dil==='en'?26:38))t=t.slice(0,(v.dil==='en'?26:38)).replace(/\s+\S*$/,'')+'…';return t;})()+(v.dil==='en'?' (İngilizce)':'')).slice(0,60),tur:'yt'});}});
@@ -12127,7 +12127,12 @@ Proje Sunumu ve Portfolyo|Projesini sunar, dijital portfolyo hazırlar.|Sunum;Po
     else if(p.T==='Y'){if(/çiz|örüntü|görerek|görüntü/.test(k))link('quickdraw');if(/yaratıcı|üretici|prompt/.test(k))link('autodraw');if(/model|teachable|öğren|sınıf|ses/.test(k)&&gi>=3)link('teachable');if(/dil|sohbet/.test(k))link('semantris');if(/karar|ağaç/.test(k))link('akinator');}
     else if(p.T==='S')link(gi<=2?'chesskid':'lichess');else if(p.T==='A'&&/mantık|algoritmik/.test(k))link('lightbot');
     try{siteEslesme(p,gi).slice(0,1).forEach(x=>u.push({tip:'link',ad:('🌐 Sitemden: '+x.ad).slice(0,60),url:x.url}));}catch(e){}
+    try{const ca=cgptAdres();if(ca&&!(typeof VELI!=='undefined'&&VELI)){const tid=TR[p.T].v,bnd=(+gi===8&&tid==='robokod')?'78_8':b;u.push({tip:'link',ad:'🤖 ChatGPT çalışması',url:ca+'#gi='+gi+'&seviye='+bnd+'&ders='+tid+'&n='+(p.idx+1)+'&unite='+(p.u+1)+'&asama='+(p.st+1)+'&konu='+encodeURIComponent(p.konu||'')});}}catch(e){}
     return u;}
+  /* Sürüm 17 (14 Aralık 2026): 🤖 ChatGPT çalışmaları — ayrı dosyada durur, buraya yalnız bağlantı olarak girer (oyun/veli bağlantılarına karışmaz).
+     Adres boşsa düğme hiç görünmez. Adres: CGPT_ADRES ya da localStorage 'dp_cgpt_adres'. */
+  const CGPT_ADRES='';
+  function cgptAdres(){let a='';try{a=String(localStorage.getItem('dp_cgpt_adres')||'').trim();}catch(e){}if(!a)a=CGPT_ADRES;a=a.split('#')[0];return /^https:\/\/[^\s]+$/.test(a)?a:'';}
 
   /* ---- 🎮 dersin oyunu + 📤 Değişim ekosistemi ---- */
   function oyunu(L){if(!L||L.resmi)return null;let blk=null;for(let j=0;j<L.parts.length;j++){const U=uygulamalar(L.parts[j],L.b,L.gi);const d=U.findIndex(x=>x.tip==='do');if(d>=0)return {j,k:d,ad:U[d].ad};}for(let j=0;j<L.parts.length;j++){const U=uygulamalar(L.parts[j],L.b,L.gi);for(let k=0;k<U.length;k++){if(U[k].tip==='etk')return {j,k,ad:U[k].ad};if(U[k].tip==='blok'&&!blk)blk={j,k,ad:U[k].ad};}}return blk;}
