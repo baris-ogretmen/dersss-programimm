@@ -12127,11 +12127,12 @@ Proje Sunumu ve Portfolyo|Projesini sunar, dijital portfolyo hazırlar.|Sunum;Po
     else if(p.T==='Y'){if(/çiz|örüntü|görerek|görüntü/.test(k))link('quickdraw');if(/yaratıcı|üretici|prompt/.test(k))link('autodraw');if(/model|teachable|öğren|sınıf|ses/.test(k)&&gi>=3)link('teachable');if(/dil|sohbet/.test(k))link('semantris');if(/karar|ağaç/.test(k))link('akinator');}
     else if(p.T==='S')link(gi<=2?'chesskid':'lichess');else if(p.T==='A'&&/mantık|algoritmik/.test(k))link('lightbot');
     try{siteEslesme(p,gi).slice(0,1).forEach(x=>u.push({tip:'link',ad:('🌐 Sitemden: '+x.ad).slice(0,60),url:x.url}));}catch(e){}
-    try{const ca=cgptAdres();if(ca&&!(typeof VELI!=='undefined'&&VELI)){const tid=TR[p.T].v,bnd=(+gi===8&&tid==='robokod')?'78_8':b;u.push({tip:'link',ad:'🤖 ChatGPT çalışması',url:ca+'#gi='+gi+'&seviye='+bnd+'&ders='+tid+'&n='+(p.idx+1)+'&unite='+(p.u+1)+'&asama='+(p.st+1)+'&konu='+encodeURIComponent(p.konu||'')});}}catch(e){}
+    try{const ca=cgptAdres();if(ca&&!(typeof VELI!=='undefined'&&VELI)){u.push({tip:'link',ad:'🤖 ChatGPT çalışması',url:cgptUrl(ca,p,b,gi)});}}catch(e){}
     return u;}
   /* Sürüm 17 (14 Aralık 2026): 🤖 ChatGPT çalışmaları — ayrı dosyada durur, buraya yalnız bağlantı olarak girer (oyun/veli bağlantılarına karışmaz).
      Adres boşsa düğme hiç görünmez. Adres: CGPT_ADRES ya da localStorage 'dp_cgpt_adres'. */
-  const CGPT_ADRES='';
+  const CGPT_ADRES='https://baris-ogretmen.github.io/dersss-programimm/chatgpt/'; /* Sürüm 18: ChatGPT'nin hazırladığı çalışmalar yüklendi (chatgpt/index.html) */
+  function cgptUrl(ca,p,b,gi){const tid=TR[p.T].v,bnd=(+gi===8&&tid==='robokod')?'78_8':b;return ca+'#gi='+gi+'&seviye='+bnd+'&ders='+tid+'&n='+(p.idx+1)+'&unite='+(p.u+1)+'&asama='+(p.st+1)+'&konu='+encodeURIComponent(p.konu||'');}
   function cgptAdres(){let a='';try{a=String(localStorage.getItem('dp_cgpt_adres')||'').trim();}catch(e){}if(!a)a=CGPT_ADRES;a=a.split('#')[0];return /^https:\/\/[^\s]+$/.test(a)?a:'';}
 
   /* ---- 🎮 dersin oyunu + 📤 Değişim ekosistemi ---- */
@@ -12281,6 +12282,8 @@ Proje Sunumu ve Portfolyo|Projesini sunar, dijital portfolyo hazırlar.|Sunum;Po
       G.forEach(x=>x.parts.forEach(p=>{let ss=[];try{ss=siteEslesme(p,x.gi);}catch(e){}ss.forEach(st=>{if(si>=3||lk.some(y=>y.url===st.url))return;const v=ov[st.url]||{};
         lk.push({url:st.url,ad:v.ad!=null?v.ad:('🌐 Sitemden: '+st.ad).slice(0,60),sec:v.sec!=null?v.sec!==false:(oto&&si===0),ek:false,site:true,ac:st.ac});si++;});}));
       try{G.forEach(x=>(window.DP_HK_LINK?window.DP_HK_LINK(x):[]).forEach(e=>{if(lk.length>=9||lk.some(y=>y.url===e.url))return;const v=ov[e.url]||{};lk.push({url:e.url,ad:v.ad!=null?v.ad:e.ad,sec:v.sec!==false,ek:false,tur:e.tur});}));}catch(e){}  /* 🧭 Hayata Köprü bağlantıları en sonda: var olanları asla dışarı itmez */
+      try{const ca=cgptAdres();if(ca&&lk.length<10){let x=null,p=null;G.some(y=>{p=(y.parts||[]).find(q=>q&&q.idx>=0);x=y;return !!p;});  /* 📘 Sürüm 18: dersin ChatGPT çalışması — tek bağlantı, en sonda, kimseyi dışarı itmez */
+        if(p){const url=cgptUrl(ca,p,x.b,x.gi);if(!lk.some(y=>y.url===url)){const v=ov[url]||{},k=String(p.konu||'').replace(/\s·\s(Keşfet|Uygula|Üret & Paylaş|Keşfediyoruz|Oynuyoruz|Üretiyoruz)$/,'').replace(/^Tanışalım:\s*/,'').trim();lk.push({url,ad:v.ad!=null?v.ad:('📘 Ders çalışması: '+k).slice(0,60),sec:v.sec!==false,ek:false,tur:'calisma'});}}}}catch(e){}
       (g.ek||[]).forEach((l,j)=>lk.push({url:l.url,ad:l.ad,sec:l.sec!==false,ek:true,j,site:/^🌐/.test(String(l.ad||''))}));return lk;};
     const lkSon=(G,gk)=>DPN_L(lkHepsi(G,gk).filter(l=>l.sec).slice(0,10).map(l=>({url:l.url,ad:l.ad||'Bağlantı'})));
     const tabanUrl=G=>{const u=[];G.forEach(x=>gonderiLinkleri(x).forEach(l=>{if(!u.includes(l.url)&&u.length<10)u.push(l.url);}));return u.join('|');};
@@ -12290,12 +12293,13 @@ Proje Sunumu ve Portfolyo|Projesini sunar, dijital portfolyo hazırlar.|Sunum;Po
       const LK=lkSon(G,gk),s=['🌟 '+K.baslik+' · '+K.sinif];
       K.dersler.forEach(d=>{s.push(d.ik+' '+d.ad+': '+d.k);if(d.z)s.push((d.zEtiket||'🌱 Bu derste')+': '+d.z);if(d.soru)s.push('🏠 Evde sorun: '+d.soru);});
       if(K.not)s.push('✨ '+K.not);try{const mq=window.DP_MERAK_SATIR&&window.DP_MERAK_SATIR(G);if(mq)s.push(mq);}catch(e){}try{const hq=window.DP_HK_SATIR&&window.DP_HK_SATIR(G);if(hq)s.push(hq);}catch(e){}
-      {const T_=lkHepsi(G,gk).filter(l=>l.sec).slice(0,10),oy=T_.filter(l=>!l.tur),ar=T_.filter(l=>l.tur==='arac'),yt=T_.filter(l=>l.tur==='yt'),fm=T_.filter(l=>l.tur==='film'),hk=T_.filter(l=>l.tur==='hk'),vl=T_.filter(l=>l.tur==='veli');
+      {const T_=lkHepsi(G,gk).filter(l=>l.sec).slice(0,10),oy=T_.filter(l=>!l.tur),ar=T_.filter(l=>l.tur==='arac'),yt=T_.filter(l=>l.tur==='yt'),fm=T_.filter(l=>l.tur==='film'),hk=T_.filter(l=>l.tur==='hk'),vl=T_.filter(l=>l.tur==='veli'),cl=T_.filter(l=>l.tur==='calisma');
         if(VIDSEC[gk]&&VIDSEC[gk].on)s.push('🎬 Dersimizin kısa video özeti ektedir — birlikte izleyebilirsiniz.');
         if(oy.length){s.push('🎮 Oyunlar (isteğe bağlı):');oy.forEach(l=>s.push('• '+numSil(l.ad)));}
         if(ar.length){s.push('🧰 Derste kullandığımız araçlar — evde denemek isterseniz:');ar.forEach(l=>s.push('• '+numSil(l.ad).replace(/^🧰 Evde denemek isterseniz:\s*/,'')));}
         if(yt.length){s.push('▶️ Konuyla ilgili kısa video (YouTube, önce bir göz atmanızı öneririm):');yt.forEach(l=>s.push('• '+numSil(l.ad).replace(/^▶️ Konu videosu:\s*/,'')));}
         if(hk.length){s.push('🧭 Hayata köprü videosu (çocuğunuzla birlikte izleyebilirsiniz):');hk.forEach(l=>s.push('• '+numSil(l.ad).replace(/^🧭 Hayata köprü videosu:\s*/,'')));}
+        if(cl.length){s.push('📘 Derste tahtada yaptığımız çalışma (evde birlikte göz atabilirsiniz):');cl.forEach(l=>s.push('• '+numSil(l.ad).replace(/^📘 Ders çalışması:\s*/,'')));}
         if(vl.length){s.push('👨‍👩‍👧 Veliler için kısa video önerisi:');vl.forEach(l=>s.push('• '+numSil(l.ad).replace(/^👨‍👩‍👧 Veliler için:\s*/,'')));}
         if(fm.length)s.push('🎬 Film için “nerede izlenir” bağlantısı aşağıda.');
         if(T_.length)s.push('👇 Hepsi aşağıdaki düğmelerde, dokunmanız yeterli.');}
