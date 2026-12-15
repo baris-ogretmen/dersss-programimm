@@ -12711,7 +12711,8 @@ Proje Sunumu ve Portfolyo|Projesini sunar, dijital portfolyo hazırlar.|Sunum;Po
     else if(x.tip==='etk')ETK.oyna(x.ders,x.oyun,x.konu,x.mod);
     else if(x.tip==='do')DO.ac(x.sp);}
   function uyg(key,j,k){const L=bul(key);if(!L)return;const x=uygulamalar(L.parts[j],L.b,L.gi)[k];if(!x)return;uygAc(x,L.b,L.gi);}
-  function isaret(key,ts0){const L=bul(key);if(!L||L.resmi)return;const o=LSx.get('dk_ilr',{})||{},dt=LSx.get('dp_ilr_tarih',{})||{},gor=LSx.get('dp_ilr_gor',{})||{},kyn=LSx.get('dp_ilr_kaynak',{})||{},hepsi=L.parts.every(p=>p.done);
+  function isaret(key,ts0){const L=bul(key);if(!L||L.resmi)return;if(!ts0&&L.ts>tarihStr(new Date())&&!L.parts.every(p=>p.done)){toast('⏳ Bu ders henüz yapılmadı ('+kisaTarih(L.tarih)+') — işlendi olarak işaretlemedim',3600);return;} /* Sürüm 19: gelecek tarihli ders işlendi sayılmaz */
+    const o=LSx.get('dk_ilr',{})||{},dt=LSx.get('dp_ilr_tarih',{})||{},gor=LSx.get('dp_ilr_gor',{})||{},kyn=LSx.get('dp_ilr_kaynak',{})||{},hepsi=L.parts.every(p=>p.done);
     L.parts.forEach(p=>{const tid=TR[p.T].v,gk=L.gi+'|'+p.T;o[L.gi]=o[L.gi]||{};o[L.gi][tid]=o[L.gi][tid]||{};
       if(hepsi){delete o[L.gi][tid][p.idx];delete dt[L.gi+'|'+tid+'|'+p.idx];delete kyn[L.gi+'|'+tid+'|'+p.idx];gor[gk]=(gor[gk]||[]).filter(i=>i!==p.idx);}
       else{o[L.gi][tid][p.idx]=1;dt[L.gi+'|'+tid+'|'+p.idx]=ts0||L.ts;kyn[L.gi+'|'+tid+'|'+p.idx]='dp';gor[gk]=[...new Set((gor[gk]||[]).concat([p.idx]))];}});
